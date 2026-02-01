@@ -1,0 +1,986 @@
+{
+  "common": {
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Sobre Nosotros",
+    "contact": "Contacto",
+    "blog": "Blog",
+    "login": "Iniciar Sesión",
+    "register": "Registrarse",
+    "cart": "Carrito",
+    "account": "Mi Cuenta",
+    "logout": "Cerrar Sesión",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "all": "Todos",
+    "none": "Ninguno",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "nav": {
+    "subscriptions": "Suscripciones",
+    "b2b": "Empresas",
+    "recipes": "Recetas",
+    "delivery": "Zonas de Entrega",
+    "personalAccount": "Cuenta Personal",
+    "businessAccount": "Cuenta Empresarial",
+    "myOrders": "Mis Pedidos",
+    "favorites": "Favoritos",
+    "points": "Mis Puntos",
+    "b2bDashboard": "Panel B2B",
+    "invoices": "Facturas",
+    "adminPanel": "Panel Admin",
+    "manageProducts": "Gestionar Productos",
+    "manageClients": "Gestionar Clientes",
+    "addresses": "Direcciones",
+    "paymentMethods": "Métodos de Pago",
+    "admin": "Administración"
+  },
+  "hero": {
+    "title": "Fresas Frescas de la Galicia",
+    "subtitle": "Cultivadas con amor en semi-hidroponía. Del campo a tu mesa en 24 horas.",
+    "cta": "Comprar Ahora",
+    "ctaSecondary": "Ver Suscripciones"
+  },
+  "features": {
+    "fresh": {
+      "title": "Ultra Frescas",
+      "description": "Cosechadas el día de la entrega"
+    },
+    "sustainable": {
+      "title": "Sostenibles",
+      "description": "Cultivo semi-hidropónico ecológico"
+    },
+    "local": {
+      "title": "Km 0",
+      "description": "Producción local en Galicia"
+    },
+    "fast": {
+      "title": "Entrega Rápida",
+      "description": "En 24h en A Coruña ciudad"
+    }
+  },
+  "products": {
+    "title": "Nuestros Productos",
+    "featured": "Productos Destacados",
+    "addToCart": "Añadir al Carrito",
+    "buyNow": "Comprar Ahora",
+    "outOfStock": "Agotado",
+    "from": "Desde",
+    "unit": "unidad",
+    "perKg": "por kg",
+    "categories": {
+      "all": "Todos",
+      "fresh": "Frescos",
+      "frozen": "Congelados",
+      "jam": "Mermeladas",
+      "pack": "Packs",
+      "other": "Otros"
+    },
+    "filters": {
+      "title": "Filtros",
+      "category": "Categoría",
+      "price": "Precio",
+      "size": "Tamaño",
+      "availability": "Disponibilidad"
+    },
+    "sort": {
+      "title": "Ordenar por",
+      "popular": "Más vendidos",
+      "newest": "Más nuevos",
+      "priceAsc": "Precio: menor a mayor",
+      "priceDesc": "Precio: mayor a menor",
+      "nameAsc": "Nombre: A-Z"
+    },
+    "details": {
+      "description": "Descripción",
+      "nutrition": "Información Nutricional",
+      "origin": "Origen y Cultivo",
+      "reviews": "Opiniones",
+      "related": "Productos Relacionados"
+    }
+  },
+  "cart": {
+    "title": "Tu Carrito",
+    "empty": "Tu carrito está vacío",
+    "emptyMessage": "¡Añade algunos productos deliciosos!",
+    "continueShopping": "Seguir Comprando",
+    "checkout": "Finalizar Compra",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "discount": "Descuento",
+    "total": "Total",
+    "remove": "Eliminar",
+    "quantity": "Cantidad",
+    "coupon": {
+      "title": "Código de Descuento",
+      "placeholder": "Introduce tu código",
+      "apply": "Aplicar",
+      "applied": "Cupón aplicado",
+      "invalid": "Código inválido",
+      "remove": "Quitar cupón"
+    },
+    "freeShipping": "¡Envío gratis!",
+    "freeShippingRemaining": "Te faltan {amount} para envío gratis"
+  },
+  "checkout": {
+    "title": "Finalizar Compra",
+    "steps": {
+      "customer": "Datos",
+      "address": "Dirección",
+      "delivery": "Entrega",
+      "payment": "Pago",
+      "review": "Revisar"
+    },
+    "customer": {
+      "title": "Tus Datos",
+      "guest": "Continuar como Invitado",
+      "login": "¿Ya tienes cuenta? Inicia sesión",
+      "register": "¿No tienes cuenta? Regístrate"
+    },
+    "address": {
+      "title": "Dirección de Entrega",
+      "saved": "Direcciones Guardadas",
+      "new": "Nueva Dirección",
+      "street": "Calle",
+      "number": "Número",
+      "floor": "Piso/Puerta",
+      "postalCode": "Código Postal",
+      "city": "Ciudad",
+      "province": "Provincia",
+      "notes": "Notas de entrega"
+    },
+    "delivery": {
+      "title": "Fecha y Hora de Entrega",
+      "date": "Fecha",
+      "timeSlot": "Horario",
+      "morning": "Mañana (9:00 - 14:00)",
+      "afternoon": "Tarde (16:00 - 21:00)",
+      "zone": "Zona de Entrega",
+      "cost": "Coste de Envío",
+      "free": "Gratis",
+      "estimatedTime": "Tiempo estimado"
+    },
+    "payment": {
+      "title": "Método de Pago",
+      "card": "Tarjeta de Crédito/Débito",
+      "bizum": "Bizum",
+      "transfer": "Transferencia Bancaria",
+      "cashOnDelivery": "Contra Reembolso (+2€)",
+      "secure": "Pago 100% seguro"
+    },
+    "review": {
+      "title": "Revisar Pedido",
+      "products": "Productos",
+      "deliveryInfo": "Información de Entrega",
+      "paymentInfo": "Información de Pago",
+      "terms": "Acepto los términos y condiciones",
+      "privacy": "He leído la política de privacidad",
+      "confirm": "Confirmar Pedido"
+    },
+    "confirmation": {
+      "title": "¡Pedido Confirmado!",
+      "orderNumber": "Número de Pedido",
+      "emailSent": "Te hemos enviado un email de confirmación",
+      "viewOrder": "Ver Pedido",
+      "continueShopping": "Seguir Comprando"
+    }
+  },
+  "subscriptions": {
+    "title": "Suscripciones",
+    "subtitle": "Recibe tus fresas frescas automáticamente",
+    "benefits": {
+      "title": "Beneficios",
+      "discount": "10-15% de descuento",
+      "priority": "Entrega prioritaria",
+      "flexibility": "Pausar o cancelar cuando quieras",
+      "exclusive": "Productos exclusivos"
+    },
+    "plans": {
+      "weekly": "Semanal",
+      "biweekly": "Quincenal",
+      "monthly": "Mensual"
+    },
+    "configure": {
+      "title": "Configura tu Suscripción",
+      "products": "Selecciona Productos",
+      "frequency": "Frecuencia",
+      "day": "Día de Entrega",
+      "timeSlot": "Horario",
+      "start": "Fecha de Inicio"
+    },
+    "manage": {
+      "title": "Gestionar Suscripción",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "cancel": "Cancelar",
+      "edit": "Editar",
+      "skip": "Saltar Entrega"
+    }
+  },
+  "account": {
+    "title": "Mi Cuenta",
+    "dashboard": "Panel",
+    "orders": "Mis Pedidos",
+    "subscriptions": "Mis Suscripciones",
+    "addresses": "Direcciones",
+    "favorites": "Favoritos",
+    "loyalty": "Puntos de Fidelidad",
+    "profile": "Perfil",
+    "notifications": "Notificaciones",
+    "settings": "Configuración"
+  },
+  "orders": {
+    "title": "Mis Pedidos",
+    "empty": "No tienes pedidos todavía",
+    "number": "Pedido",
+    "date": "Fecha",
+    "status": "Estado",
+    "total": "Total",
+    "details": "Ver Detalles",
+    "track": "Rastrear",
+    "reorder": "Repetir Pedido",
+    "statuses": {
+      "pending": "Pendiente",
+      "confirmed": "Confirmado",
+      "preparing": "Preparando",
+      "shipped": "Enviado",
+      "delivered": "Entregado",
+      "cancelled": "Cancelado"
+    }
+  },
+  "loyalty": {
+    "title": "Programa de Fidelidad",
+    "points": "Puntos",
+    "balance": "Tu Saldo",
+    "earn": "Cómo Ganar",
+    "redeem": "Canjear Puntos",
+    "history": "Historial",
+    "tiers": {
+      "bronze": "Bronce",
+      "silver": "Plata",
+      "gold": "Oro"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "¡Bienvenido de nuevo!",
+      "subtitle": "Inicia sesión en tu cuenta",
+      "email": "Email",
+      "password": "Contraseña",
+      "remember": "Recordarme",
+      "forgot": "¿Olvidaste?",
+      "submit": "Entrar",
+      "submitting": "Entrando...",
+      "noAccount": "¿No tienes cuenta?",
+      "register": "Crear cuenta",
+      "or": "o continuar con",
+      "google": "Google",
+      "github": "GitHub",
+      "secure": "Seguro",
+      "validation": {
+        "invalidEmail": "Email inválido",
+        "passwordMin": "La contraseña debe tener al menos 6 caracteres"
+      },
+      "error": "Email o contraseña incorrectos"
+    },
+    "register": {
+      "title": "Crear Cuenta",
+      "subtitle": "Únete a nosotros y disfruta de las mejores fresas de Galicia",
+      "fullName": "Nombre Completo",
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "email": "Email",
+      "phone": "Teléfono",
+      "password": "Contraseña",
+      "confirmPassword": "Confirmar Contraseña",
+      "userType": "Tipo de Cuenta",
+      "b2c": "Particular",
+      "b2cDescription": "Para uso personal",
+      "b2b": "Empresa",
+      "b2bDescription": "Precios mayorista",
+      "companyName": "Nombre de la Empresa",
+      "companyTaxId": "NIF de la Empresa",
+      "terms": "Acepto los términos y condiciones",
+      "termsText": "He leído y acepto los",
+      "termsLink": "Términos y Condiciones",
+      "privacyLink": "Política de Privacidad",
+      "and": "y la",
+      "marketing": "Quiero recibir novedades, ofertas y promociones por email",
+      "submit": "Crear Cuenta",
+      "submitting": "Creando cuenta...",
+      "hasAccount": "¿Ya tienes cuenta?",
+      "login": "Iniciar sesión",
+      "orContinueWith": "o continuar con",
+      "validation": {
+        "firstNameTooShort": "Nombre muy corto",
+        "lastNameTooShort": "Apellido muy corto",
+        "invalidEmail": "Email inválido",
+        "invalidPhone": "Teléfono inválido",
+        "passwordMin": "Mínimo 8 caracteres",
+        "passwordUppercase": "Una letra mayúscula",
+        "passwordLowercase": "Una letra minúscula",
+        "passwordNumber": "Un número",
+        "passwordMismatch": "Las contraseñas no coinciden",
+        "acceptTerms": "Debes aceptar los términos"
+      },
+      "error": "Error al crear la cuenta. Inténtalo de nuevo."
+    },
+    "forgotPassword": {
+      "title": "Recuperar Contraseña",
+      "description": "Te enviaremos un email con instrucciones para restablecer tu contraseña",
+      "email": "Email",
+      "submit": "Enviar instrucciones",
+      "back": "Volver al inicio de sesión"
+    },
+    "verifyEmail": {
+      "title": "Verificar Email",
+      "description": "Verifica tu email para activar tu cuenta",
+      "verifying": "Verificando tu email...",
+      "success": "¡Email verificado con éxito!",
+      "successDescription": "Tu cuenta está activa. Serás redirigido al login.",
+      "error": "Error en la verificación",
+      "expired": "El link ha expirado. Introduce tu email para recibir un nuevo link:",
+      "noToken": "Link de verificación no encontrado",
+      "resend": "Reenviar",
+      "resendSuccess": "¡Email de verificación enviado!"
+    },
+    "resetPassword": {
+      "title": "Redefinir Contraseña",
+      "description": "Introduce tu nueva contraseña",
+      "newPassword": "Nueva Contraseña",
+      "confirmPassword": "Confirmar Contraseña",
+      "submit": "Redefinir Contraseña",
+      "submitting": "Redefiniendo...",
+      "success": "¡Contraseña redefinida con éxito!",
+      "successDescription": "Tu contraseña ha sido cambiada. Serás redirigido al login.",
+      "invalidLink": "Link inválido o expirado",
+      "requestNew": "Solicitar nuevo link"
+    }
+  },
+  "b2b": {
+    "title": "Portal Empresas",
+    "subtitle": "Precios especiales para profesionales",
+    "hero": {
+      "badge": "B2B",
+      "breadcrumb": "Clientes Empresariales",
+      "home": "Inicio",
+      "title": "Fresas Premium para tu Negocio",
+      "description": "Suministramos restaurantes, hoteles, supermercados e industrias alimentarias con las mejores fresas de Galicia. Calidad consistente, entregas fiables y precios competitivos.",
+      "salesBtn": "Hablar con ventas",
+      "quoteBtn": "Pedir presupuesto"
+    },
+    "benefits": {
+      "badge": "Ventajas Exclusivas",
+      "title": "¿Por qué elegir Gota Vermelha?",
+      "subtitle": "Ofrecemos condiciones especiales para clientes empresariales, adaptadas a las necesidades de tu negocio.",
+      "items": {
+        "wholesale": {
+          "title": "Precios Mayorista",
+          "description": "Descuentos progresivos hasta 30% según el volumen de compra."
+        },
+        "delivery": {
+          "title": "Entregas Programadas",
+          "description": "Entregas regulares en la frecuencia que mejor se adapte a tu negocio."
+        },
+        "invoice": {
+          "title": "Facturación Mensual",
+          "description": "Pago a 30 días con factura única mensual consolidada."
+        },
+        "manager": {
+          "title": "Gestor Dedicado",
+          "description": "Soporte personalizado con un gestor de cuenta exclusivo."
+        },
+        "quality": {
+          "title": "Garantía de Calidad",
+          "description": "Productos certificados con trazabilidad completa."
+        },
+        "availability": {
+          "title": "Disponibilidad",
+          "description": "Stock garantizado durante todo el año para tu negocio."
+        }
+      }
+    },
+    "priceTable": {
+      "badge": "Tabla de Precios",
+      "title": "Precios por Volumen",
+      "subtitle": "Cuanto mayor sea el volumen, mayor será tu descuento. Precios para Fresas Premium Clase I.",
+      "headers": {
+        "volume": "Volumen Semanal",
+        "discount": "Descuento",
+        "price": "Precio/kg"
+      },
+      "consult": "Consultar",
+      "note": "Precios sujetos a variación estacional. IVA no incluido. Transporte incluido para pedidos superiores a 25kg en Galicia."
+    },
+    "testimonials": {
+      "badge": "Testimonios",
+      "title": "Lo que dicen nuestros clientes",
+      "subtitle": "Empresas que ya confían en nosotros"
+    },
+    "form": {
+      "badge": "Solicita Información",
+      "title": "¿Interesado en ser cliente B2B?",
+      "subtitle": "Rellena el formulario y nos pondremos en contacto contigo en menos de 24h.",
+      "companyName": "Nombre de la Empresa",
+      "companyNamePlaceholder": "Tu Empresa S.L.",
+      "nif": "NIF / CIF",
+      "nifPlaceholder": "B12345678",
+      "contactName": "Nombre de Contacto",
+      "contactNamePlaceholder": "Tu nombre",
+      "email": "Email",
+      "emailPlaceholder": "empresa@email.com",
+      "phone": "Teléfono",
+      "phonePlaceholder": "+34 600 000 000",
+      "businessType": "Tipo de Negocio",
+      "businessTypePlaceholder": "Seleccionar...",
+      "volume": "Volumen Mensual Estimado",
+      "volumePlaceholder": "Seleccionar...",
+      "message": "Mensaje (Opcional)",
+      "messagePlaceholder": "Cuéntanos sobre tu negocio y necesidades...",
+      "submit": "Enviar Solicitud",
+      "submitting": "Enviando...",
+      "privacy": "Al enviar, aceptas nuestra política de privacidad",
+      "success": {
+        "title": "¡Solicitud Enviada!",
+        "message": "Gracias por tu interés. Nuestro equipo comercial se pondrá en contacto contigo en menos de 24 horas.",
+        "returnBtn": "Volver al inicio"
+      }
+    },
+    "businessTypes": {
+      "restaurant": "Restaurante",
+      "hotel": "Hotel / Catering",
+      "retail": "Retail / Supermercado",
+      "wholesale": "Mayorista",
+      "foodIndustry": "Industria Alimentaria",
+      "other": "Otro"
+    },
+    "volumes": {
+      "small": "5-10 kg/semana",
+      "medium": "10-25 kg/semana",
+      "large": "25-50 kg/semana",
+      "xlarge": "50-100 kg/semana",
+      "xxlarge": "+100 kg/semana"
+    },
+    "cta": {
+      "title": "¿Prefieres hablar directamente?",
+      "subtitle": "Nuestro equipo comercial está disponible para atenderte",
+      "phone": "+34 981 123 456",
+      "email": "b2b@gotavermelha.com",
+      "hours": "Lun-Vie: 9:00 - 18:00"
+    },
+    "register": {
+      "title": "Registro Empresa",
+      "companyName": "Razón Social",
+      "cif": "CIF",
+      "businessType": "Tipo de Negocio",
+      "fiscalAddress": "Dirección Fiscal",
+      "volume": "Volumen Mensual Estimado"
+    },
+    "dashboard": {
+      "title": "Panel B2B",
+      "orders": "Pedidos del Mes",
+      "spent": "Gasto Total",
+      "invoices": "Facturas",
+      "quickOrder": "Pedido Rápido"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Recetas, consejos y novedades",
+    "categories": {
+      "all": "Todos",
+      "recipe": "Recetas",
+      "sustainability": "Sostenibilidad",
+      "tips": "Consejos",
+      "news": "Noticias"
+    },
+    "readMore": "Leer más",
+    "readingTime": "{minutes} min de lectura",
+    "share": "Compartir",
+    "related": "Artículos Relacionados"
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "story": "Nuestra Historia",
+    "mission": "Misión",
+    "values": "Valores",
+    "team": "Nuestro Equipo",
+    "farm": "Nuestra Granja"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Tienes alguna pregunta? Escríbenos",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "submit": "Enviar Mensaje"
+    },
+    "info": {
+      "address": "Dirección",
+      "phone": "Teléfono",
+      "email": "Email",
+      "hours": "Horario"
+    }
+  },
+  "footer": {
+    "description": "Fresas frescas semi-hidropónicas de la Galicia. Del campo a tu mesa.",
+    "links": {
+      "shop": "Tienda",
+      "about": "Sobre Nosotros",
+      "contact": "Contacto",
+      "blog": "Blog",
+      "faq": "Preguntas Frecuentes",
+      "delivery": "Zonas de Entrega"
+    },
+    "legal": {
+      "title": "Legal",
+      "terms": "Términos y Condiciones",
+      "privacy": "Política de Privacidad",
+      "cookies": "Política de Cookies",
+      "returns": "Devoluciones"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Suscríbete para recibir ofertas exclusivas",
+      "placeholder": "Tu email",
+      "submit": "Suscribirse"
+    },
+    "social": "Síguenos",
+    "copyright": "© {year} Gota Vermelha. Todos los derechos reservados."
+  },
+  "errors": {
+    "generic": "Ha ocurrido un error. Inténtalo de nuevo.",
+    "notFound": "Página no encontrada",
+    "unauthorized": "No tienes permisos para acceder",
+    "serverError": "Error del servidor",
+    "networkError": "Error de conexión"
+  },
+  "validation": {
+    "required": "Este campo es obligatorio",
+    "email": "Email inválido",
+    "minLength": "Mínimo {min} caracteres",
+    "maxLength": "Máximo {max} caracteres",
+    "passwordMatch": "Las contraseñas no coinciden",
+    "phone": "Teléfono inválido",
+    "postalCode": "Código postal inválido"
+  },
+  "deliveryZones": {
+    "title": "Zonas de Entrega",
+    "subtitle": "Entregamos fresas frescas en toda Galicia. Verifica si entregamos en tu zona y conoce nuestros horarios.",
+    "checkZone": "Verifica tu zona",
+    "postalPlaceholder": "Introduce tu código postal (ej: 15001)",
+    "verify": "Verificar",
+    "weDeliver": "¡Entregamos en tu zona! 🎉",
+    "deliveryIn": "Entrega en",
+    "freeFrom": "Entrega gratuita a partir de",
+    "deliveryFee": "Tasa de entrega",
+    "freeAbove": "gratis por encima de",
+    "zoneNotFound": "Zona no encontrada",
+    "zoneNotFoundMsg": "Por el momento no entregamos en esa zona. ¡Contáctanos para saber cuándo llegaremos!",
+    "ourZones": "Nuestras Zonas de Entrega",
+    "ourZonesSubtitle": "Cubrimos toda Galicia con entregas regulares. Consulta las condiciones para cada zona.",
+    "preferredZone": "⭐ Zona Preferencial",
+    "active": "Activo",
+    "comingSoon": "Próximamente",
+    "minOrder": "Mín.",
+    "deliveryDays": "Días de entrega",
+    "deliveryTimes": "Horarios de Entrega",
+    "deliveryTimesSubtitle": "Elige el horario que mejor se adapte a tu rutina",
+    "morning": "Mañana",
+    "afternoon": "Tarde",
+    "evening": "Noche",
+    "howItWorks": "Cómo Funciona",
+    "step1": "Haz el pedido",
+    "step1Desc": "Elige tus fresas favoritas",
+    "step2": "Elige la fecha",
+    "step2Desc": "Selecciona día y horario",
+    "step3": "Entregamos",
+    "step3Desc": "Fresas frescas a tu puerta",
+    "step4": "Disfruta",
+    "step4Desc": "Saborea la frescura",
+    "faq": "Preguntas Frecuentes",
+    "faqSubtitle": "Todo sobre nuestras entregas",
+    "readyToOrder": "¿Listo para Pedir?",
+    "readyToOrderSubtitle": "Fresas frescas de Galicia entregadas directamente a tu casa",
+    "viewProducts": "Ver Productos"
+  },
+  "subscriptionsPage": {
+    "title": "Fresas Frescas",
+    "titleHighlight": "Cada Semana",
+    "subtitle": "Suscríbete y recibe las mejores fresas de Galicia directamente en tu casa. Frescas, sabrosas y con descuento exclusivo.",
+    "benefits": "Ventajas de Ser Suscriptor",
+    "discount": "Hasta 20% de descuento",
+    "discountDesc": "Ahorro garantizado en todas las entregas",
+    "priorityDelivery": "Entrega prioritaria",
+    "priorityDeliveryDesc": "Siempre los primeros en recibir",
+    "flexibility": "Flexibilidad total",
+    "flexibilityDesc": "Pausa o cancela cuando quieras",
+    "gifts": "Regalos exclusivos",
+    "giftsDesc": "Sorpresas especiales para suscriptores",
+    "freshest": "Producto más fresco",
+    "freshestDesc": "Cosechado especialmente para ti",
+    "doublePoints": "Puntos en doble",
+    "doublePointsDesc": "Acumula puntos de fidelidad 2x más rápido",
+    "choosePlan": "Elige Tu Plan",
+    "choosePlanSubtitle": "Todos los planes incluyen entrega gratuita y se pueden cancelar en cualquier momento",
+    "basic": "Básico",
+    "basicDesc": "Perfecto para probar",
+    "family": "Familiar",
+    "familyDesc": "El más popular",
+    "premium": "Premium",
+    "premiumDesc": "Para verdaderos amantes",
+    "mostPopular": "Más Popular",
+    "perWeek": "/semana",
+    "selected": "Seleccionado",
+    "select": "Seleccionar",
+    "freshStrawberries": "de fresas frescas",
+    "weeklyDelivery": "Entrega semanal",
+    "totalFlexibility": "Flexibilidad total",
+    "cancelAnytime": "Cancelar en cualquier momento",
+    "priorityDeliveryFeature": "Prioridad en la entrega",
+    "exclusiveRecipes": "Recetas exclusivas",
+    "surpriseGifts": "Regalos sorpresa",
+    "freeDelivery": "Entrega prioritaria gratuita",
+    "exclusiveProducts": "Productos exclusivos",
+    "earlyAccess": "Acceso anticipado a novedades",
+    "dedicatedSupport": "Soporte dedicado",
+    "configureSubscription": "Configura Tu Suscripción",
+    "deliveryFrequency": "Frecuencia de Entrega",
+    "weekly": "Semanal",
+    "biweekly": "Quincenal",
+    "monthly": "Mensual",
+    "extraDiscount": "desc. extra",
+    "deliveryDay": "Día de Entrega",
+    "deliveryTime": "Horario de Entrega",
+    "monday": "Lunes",
+    "wednesday": "Miércoles",
+    "friday": "Viernes",
+    "saturday": "Sábado",
+    "morningTime": "Mañana (9h-13h)",
+    "afternoonTime": "Tarde (14h-18h)",
+    "eveningTime": "Noche (18h-21h)",
+    "summary": "Resumen de la Suscripción",
+    "plan": "Plan",
+    "frequency": "Frecuencia",
+    "delivery": "Entrega",
+    "totalPerDelivery": "Total por entrega",
+    "additionalSavings": "Ahorro adicional de {percent}% por elegir frecuencia {frequency}",
+    "startSubscription": "Iniciar Suscripción",
+    "termsAccept": "Al suscribirte, aceptas nuestros",
+    "termsOfService": "Términos de Servicio",
+    "and": "y",
+    "privacyPolicy": "Política de Privacidad",
+    "faq": "Preguntas Frecuentes",
+    "faqSubtitle": "Todo lo que necesitas saber sobre nuestras suscripciones",
+    "faqCancel": "¿Puedo cancelar en cualquier momento?",
+    "faqCancelAnswer": "¡Sí! No hay compromiso de permanencia. Puedes cancelar, pausar o modificar tu suscripción en cualquier momento a través de tu cuenta.",
+    "faqDelivery": "¿Cómo funciona la entrega?",
+    "faqDeliveryAnswer": "Entregamos directamente en tu dirección en el día y horario elegidos. Recibirás una notificación cuando la entrega esté en camino.",
+    "faqChangePlan": "¿Puedo cambiar mi plan?",
+    "faqChangePlanAnswer": "Sí, puedes hacer upgrade o downgrade de tu plan en cualquier momento. El cambio se aplicará en la próxima entrega.",
+    "faqNotHome": "¿Y si no estoy en casa?",
+    "faqNotHomeAnswer": "Puedes dejar instrucciones especiales para la entrega o reprogramar para otro día a través de la app o web.",
+    "faqFresh": "¿Las fresas siempre son frescas?",
+    "faqFreshAnswer": "¡Absolutamente! Nuestras fresas se cosechan el día de la entrega o el día anterior, garantizando máxima frescura.",
+    "ctaTitle": "Empieza Hoy y Gana 10% Extra",
+    "ctaSubtitle": "En tu primera suscripción, te ofrecemos un descuento adicional del 10%. Usa el código PRIMERA10 en el checkout.",
+    "startNow": "Empezar Ahora",
+    "talkToUs": "Hablar con Nosotros"
+  },
+  "b2bDashboard": {
+    "title": "Dashboard",
+    "settings": "Configuración",
+    "newOrder": "Nuevo Pedido",
+    "nif": "NIF",
+    "discount": "Descuento",
+    "totalPurchased": "Total Comprado",
+    "ordersThisMonth": "Pedidos Este Mes",
+    "kgPurchased": "Kg Comprados",
+    "totalSavings": "Ahorro Total",
+    "recentOrders": "Pedidos Recientes",
+    "viewAll": "Ver todos",
+    "order": "Pedido",
+    "products": "Productos",
+    "total": "Total",
+    "status": "Estado",
+    "delivered": "Entregado",
+    "processing": "En proceso",
+    "scheduled": "Programado",
+    "scheduledDeliveries": "Entregas Programadas",
+    "manageDeliveries": "Gestionar entregas",
+    "scheduleNew": "Programar Nueva Entrega",
+    "accountManager": "Tu Gestor de Cuenta",
+    "contactManager": "Contactar Gestor",
+    "creditLine": "Línea de Crédito",
+    "used": "Utilizado",
+    "paymentTerms": "Plazo de pago",
+    "pendingInvoices": "Facturas Pendientes",
+    "dueDate": "Vence",
+    "noPendingInvoices": "Sin facturas pendientes",
+    "viewAllInvoices": "Ver todas las facturas",
+    "quickActions": "Acciones Rápidas",
+    "repeatLastOrder": "Repetir Último Pedido",
+    "exportHistory": "Exportar Historial",
+    "requestQuote": "Solicitar Presupuesto"
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Términos y Condiciones",
+      "breadcrumb": "Términos y Condiciones",
+      "title": "Términos y Condiciones de Uso",
+      "lastUpdated": "Última actualización",
+      "index": "Índice",
+      "sections": {
+        "intro": {
+          "title": "1. Introducción",
+          "content": "Bienvenido a Gota Vermelha. Estos términos y condiciones rigen el uso de nuestro sitio web y la compra de productos. Al acceder o utilizar nuestros servicios, usted acepta estar vinculado por estos términos."
+        },
+        "definitions": {
+          "title": "2. Definiciones",
+          "content": "\"Sitio\" se refiere a gotavermelha.com. \"Usuario\" se refiere a cualquier persona que acceda al sitio. \"Productos\" se refiere a las fresas y productos relacionados que vendemos. \"Nosotros\" se refiere a Gota Vermelha."
+        },
+        "account": {
+          "title": "3. Cuenta de Usuario",
+          "content": "Para realizar compras, debe crear una cuenta proporcionando información precisa y actualizada. Es responsable de mantener la confidencialidad de su cuenta y contraseña."
+        },
+        "orders": {
+          "title": "4. Pedidos y Pagos",
+          "content": "Todos los pedidos están sujetos a disponibilidad. Los precios pueden cambiar sin previo aviso. Aceptamos varios métodos de pago seguros. La confirmación del pedido se enviará por correo electrónico."
+        },
+        "delivery": {
+          "title": "5. Entregas",
+          "content": "Realizamos entregas en las zonas especificadas. Los tiempos de entrega son estimados. No somos responsables de retrasos causados por circunstancias fuera de nuestro control."
+        },
+        "returns": {
+          "title": "6. Devoluciones",
+          "content": "Debido a la naturaleza perecedera de nuestros productos, las devoluciones solo se aceptan si el producto llega dañado o no cumple con los estándares de calidad. Contacte con nosotros dentro de las 24 horas."
+        },
+        "subscriptions": {
+          "title": "7. Suscripciones",
+          "content": "Las suscripciones se renuevan automáticamente. Puede cancelar en cualquier momento antes del próximo ciclo de facturación. Los reembolsos no se emiten por períodos parciales."
+        },
+        "intellectual": {
+          "title": "8. Propiedad Intelectual",
+          "content": "Todo el contenido del sitio, incluidas imágenes, textos y logotipos, está protegido por derechos de autor. No se permite la reproducción sin autorización escrita."
+        },
+        "liability": {
+          "title": "9. Limitación de Responsabilidad",
+          "content": "No seremos responsables de daños indirectos, incidentales o consecuentes. Nuestra responsabilidad máxima se limita al valor de la compra."
+        },
+        "modifications": {
+          "title": "10. Modificaciones",
+          "content": "Nos reservamos el derecho de modificar estos términos en cualquier momento. Los cambios entrarán en vigor inmediatamente después de su publicación."
+        },
+        "law": {
+          "title": "11. Ley Aplicable",
+          "content": "Estos términos se rigen por las leyes de España. Cualquier disputa se resolverá en los tribunales de A Coruña."
+        },
+        "contact": {
+          "title": "12. Contacto",
+          "content": "Para cualquier consulta sobre estos términos, contáctenos en legal@gotavermelha.com o a través de nuestro formulario de contacto."
+        }
+      },
+      "relatedLinks": "Enlaces Relacionados",
+      "privacyLink": "Política de Privacidad",
+      "cookiesLink": "Política de Cookies",
+      "returnsLink": "Política de Devoluciones"
+    },
+    "privacy": {
+      "pageTitle": "Política de Privacidad",
+      "breadcrumb": "Política de Privacidad",
+      "title": "Política de Privacidad",
+      "lastUpdated": "Última actualización",
+      "index": "Índice",
+      "sections": {
+        "controller": {
+          "title": "1. Responsable del Tratamiento",
+          "content": "Gota Vermelha, con domicilio en A Coruña, Galicia, España, es el responsable del tratamiento de sus datos personales. Puede contactarnos en privacy@gotavermelha.com."
+        },
+        "dataCollected": {
+          "title": "2. Datos Recopilados",
+          "content": "Recopilamos datos de identificación (nombre, email, teléfono), datos de entrega (dirección), datos de pago (procesados de forma segura por terceros), y datos de navegación (cookies, IP)."
+        },
+        "purposes": {
+          "title": "3. Finalidades",
+          "content": "Utilizamos sus datos para: procesar pedidos, gestionar entregas, enviar comunicaciones comerciales (con su consentimiento), mejorar nuestros servicios y cumplir obligaciones legales."
+        },
+        "legalBasis": {
+          "title": "4. Base Legal",
+          "content": "El tratamiento se basa en: ejecución del contrato (pedidos), consentimiento (marketing), interés legítimo (mejora del servicio) y obligación legal (facturación)."
+        },
+        "retention": {
+          "title": "5. Conservación",
+          "content": "Conservamos sus datos durante la relación comercial y posteriormente según los plazos legales (facturas: 6 años, datos de navegación: 2 años)."
+        },
+        "sharing": {
+          "title": "6. Compartición de Datos",
+          "content": "Compartimos datos con: empresas de transporte, procesadores de pago, proveedores de servicios IT. No vendemos sus datos a terceros."
+        },
+        "rights": {
+          "title": "7. Sus Derechos",
+          "content": "Tiene derecho a acceder, rectificar, suprimir, portar y oponerse al tratamiento de sus datos. Puede ejercer estos derechos en privacy@gotavermelha.com."
+        },
+        "security": {
+          "title": "8. Seguridad",
+          "content": "Implementamos medidas técnicas y organizativas para proteger sus datos: cifrado SSL, acceso restringido, copias de seguridad periódicas."
+        },
+        "cookies": {
+          "title": "9. Cookies",
+          "content": "Utilizamos cookies para mejorar su experiencia. Consulte nuestra Política de Cookies para más información sobre los tipos y cómo gestionarlas."
+        },
+        "changes": {
+          "title": "10. Cambios",
+          "content": "Podemos actualizar esta política. Le notificaremos cambios significativos por email o mediante aviso en el sitio."
+        }
+      },
+      "relatedLinks": "Enlaces Relacionados",
+      "termsLink": "Términos y Condiciones",
+      "cookiesLink": "Política de Cookies",
+      "contactLink": "Contacto"
+    },
+    "faq": {
+      "pageTitle": "Preguntas Frecuentes",
+      "breadcrumb": "FAQ",
+      "title": "Preguntas Frecuentes",
+      "subtitle": "Encuentra respuestas a las preguntas más comunes",
+      "searchPlaceholder": "Buscar preguntas...",
+      "categories": {
+        "orders": "Pedidos",
+        "delivery": "Entregas",
+        "products": "Productos",
+        "subscriptions": "Suscripciones",
+        "account": "Cuenta",
+        "payment": "Pagos"
+      },
+      "questions": {
+        "orders": {
+          "q1": "¿Cómo hago un pedido?",
+          "a1": "Puedes hacer un pedido directamente en nuestra web. Simplemente añade los productos al carrito, introduce tu dirección de entrega y completa el pago de forma segura.",
+          "q2": "¿Puedo modificar mi pedido?",
+          "a2": "Puedes modificar tu pedido dentro de las 2 horas posteriores a la confirmación. Después, contacta con nuestro servicio de atención al cliente.",
+          "q3": "¿Cómo cancelo un pedido?",
+          "a3": "Para cancelar un pedido, accede a tu cuenta, ve a 'Mis Pedidos' y selecciona 'Cancelar'. Si ya está en preparación, contacta con nosotros."
+        },
+        "delivery": {
+          "q1": "¿Cuáles son las zonas de entrega?",
+          "a1": "Actualmente entregamos en A Coruña ciudad y alrededores. Consulta nuestra página de zonas de entrega para ver si llegamos a tu dirección.",
+          "q2": "¿Cuánto tarda la entrega?",
+          "a2": "Las entregas se realizan en 24-48 horas. Los pedidos realizados antes de las 14:00 se entregan al día siguiente.",
+          "q3": "¿Cuánto cuesta el envío?",
+          "a3": "El envío es gratuito para pedidos superiores a 25€. Para pedidos inferiores, el coste es de 3,50€."
+        },
+        "products": {
+          "q1": "¿Cómo se cultivan las fresas?",
+          "a1": "Nuestras fresas se cultivan en semi-hidroponía, un método sostenible que reduce el uso de agua y pesticidas, garantizando fresas más sabrosas y ecológicas.",
+          "q2": "¿Cuánto duran las fresas frescas?",
+          "a2": "Recomendamos consumir las fresas frescas en 3-5 días. Guárdalas en el frigorífico sin lavar hasta el momento de consumir.",
+          "q3": "¿Ofrecen productos orgánicos?",
+          "a3": "Sí, todas nuestras fresas son cultivadas de forma sostenible con prácticas respetuosas con el medio ambiente."
+        },
+        "subscriptions": {
+          "q1": "¿Cómo funcionan las suscripciones?",
+          "a1": "Elige la frecuencia (semanal, quincenal o mensual) y el tamaño del pack. Recibirás fresas frescas automáticamente con un 15% de descuento.",
+          "q2": "¿Puedo pausar mi suscripción?",
+          "a2": "Sí, puedes pausar tu suscripción en cualquier momento desde tu cuenta. También puedes saltar entregas específicas.",
+          "q3": "¿Hay compromiso de permanencia?",
+          "a3": "No, puedes cancelar tu suscripción cuando quieras sin penalización."
+        },
+        "account": {
+          "q1": "¿Cómo creo una cuenta?",
+          "a1": "Haz clic en 'Registrarse' en la esquina superior derecha. Puedes registrarte con tu email o usar Google/Apple para un registro más rápido.",
+          "q2": "¿Cómo recupero mi contraseña?",
+          "a2": "En la página de inicio de sesión, haz clic en '¿Olvidaste tu contraseña?' e introduce tu email para recibir un enlace de recuperación.",
+          "q3": "¿Cómo elimino mi cuenta?",
+          "a3": "Puedes solicitar la eliminación de tu cuenta contactando con privacy@gotavermelha.com. Procesaremos tu solicitud en 48 horas."
+        },
+        "payment": {
+          "q1": "¿Qué métodos de pago aceptan?",
+          "a1": "Aceptamos tarjetas de crédito/débito (Visa, Mastercard, American Express), PayPal, Apple Pay, Google Pay y transferencia bancaria.",
+          "q2": "¿Es seguro pagar en la web?",
+          "a2": "Sí, utilizamos cifrado SSL y procesamos los pagos a través de Stripe, uno de los procesadores más seguros del mundo.",
+          "q3": "¿Puedo pagar contra reembolso?",
+          "a3": "Actualmente no ofrecemos pago contra reembolso. Todos los pagos deben realizarse online antes de la entrega."
+        }
+      },
+      "stillHaveQuestions": "¿Aún tienes preguntas?",
+      "contactUs": "Contáctanos",
+      "contactDescription": "Nuestro equipo está disponible de lunes a viernes de 9:00 a 18:00"
+    },
+    "returns": {
+      "pageTitle": "Política de Devoluciones",
+      "breadcrumb": "Devoluciones",
+      "title": "Política de Devoluciones",
+      "subtitle": "Tu satisfacción es nuestra prioridad",
+      "guarantee": {
+        "title": "Garantía de Frescura",
+        "description": "Si no estás 100% satisfecho con la calidad de nuestras fresas, te lo solucionamos."
+      },
+      "sections": {
+        "freshProducts": {
+          "title": "Productos Frescos",
+          "content": "Debido a la naturaleza perecedera de nuestras fresas frescas, no aceptamos devoluciones estándar. Sin embargo, si el producto llega dañado, en mal estado o no cumple con nuestros estándares de calidad, te ofrecemos:",
+          "options": {
+            "refund": "Reembolso completo",
+            "replacement": "Envío de reemplazo sin coste",
+            "credit": "Crédito en tu cuenta para futuras compras"
+          }
+        },
+        "howTo": {
+          "title": "Cómo Solicitar una Devolución",
+          "steps": {
+            "step1": {
+              "title": "Contacta en 24h",
+              "description": "Envíanos un email o llámanos dentro de las 24 horas siguientes a la recepción del pedido."
+            },
+            "step2": {
+              "title": "Envía Fotos",
+              "description": "Adjunta fotos del producto y el embalaje para que podamos evaluar el problema."
+            },
+            "step3": {
+              "title": "Espera Confirmación",
+              "description": "Te responderemos en menos de 24 horas con la solución más adecuada."
+            },
+            "step4": {
+              "title": "Recibe tu Solución",
+              "description": "Procesaremos el reembolso o enviaremos el reemplazo lo antes posible."
+            }
+          }
+        },
+        "otherProducts": {
+          "title": "Otros Productos",
+          "content": "Para productos no perecederos (mermeladas, conservas), tienes 14 días desde la recepción para solicitar una devolución. El producto debe estar sin abrir y en su embalaje original."
+        },
+        "subscriptions": {
+          "title": "Suscripciones",
+          "content": "Puedes cancelar tu suscripción en cualquier momento. No se emiten reembolsos por entregas ya realizadas. Si cancelas antes del próximo ciclo, no se te cobrará."
+        },
+        "exclusions": {
+          "title": "Exclusiones",
+          "content": "No se aceptan devoluciones por: productos consumidos parcialmente, daños causados por almacenamiento inadecuado, o preferencias personales de sabor."
+        }
+      },
+      "contact": {
+        "title": "¿Necesitas Ayuda?",
+        "description": "Estamos aquí para ayudarte",
+        "email": "devoluciones@gotavermelha.com",
+        "phone": "+34 981 XXX XXX",
+        "hours": "Lunes a Viernes: 9:00 - 18:00"
+      }
+    }
+  }
+}

@@ -1,0 +1,986 @@
+{
+  "common": {
+    "home": "Inicio",
+    "products": "Produtos",
+    "about": "Sobre Nós",
+    "contact": "Contacto",
+    "blog": "Blog",
+    "login": "Iniciar Sesión",
+    "register": "Rexistrarse",
+    "cart": "Carro",
+    "account": "A Miña Conta",
+    "logout": "Pechar Sesión",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "error": "Erro",
+    "success": "Éxito",
+    "save": "Gardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "close": "Pechar",
+    "back": "Volver",
+    "next": "Seguinte",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "all": "Todos",
+    "none": "Ningún",
+    "yes": "Si",
+    "no": "Non"
+  },
+  "nav": {
+    "subscriptions": "Subscricións",
+    "b2b": "Empresas",
+    "recipes": "Receitas",
+    "delivery": "Zonas de Entrega",
+    "personalAccount": "Conta Persoal",
+    "businessAccount": "Conta Empresarial",
+    "myOrders": "Os Meus Pedidos",
+    "favorites": "Favoritos",
+    "points": "Os Meus Puntos",
+    "b2bDashboard": "Panel B2B",
+    "invoices": "Facturas",
+    "adminPanel": "Panel Admin",
+    "manageProducts": "Xestionar Produtos",
+    "manageClients": "Xestionar Clientes",
+    "addresses": "Enderezos",
+    "paymentMethods": "Métodos de Pago",
+    "admin": "Administración"
+  },
+  "hero": {
+    "title": "Amorodos Frescos da Galicia",
+    "subtitle": "Cultivados con amor en semi-hidroponía. Do campo á túa mesa en 24 horas.",
+    "cta": "Comprar Agora",
+    "ctaSecondary": "Ver Subscricións"
+  },
+  "features": {
+    "fresh": {
+      "title": "Ultra Frescos",
+      "description": "Colleitados o día da entrega"
+    },
+    "sustainable": {
+      "title": "Sostibles",
+      "description": "Cultivo semi-hidropónico ecolóxico"
+    },
+    "local": {
+      "title": "Km 0",
+      "description": "Produción local en Galicia"
+    },
+    "fast": {
+      "title": "Entrega Rápida",
+      "description": "En 24h na Coruña cidade"
+    }
+  },
+  "products": {
+    "title": "Os Nosos Produtos",
+    "featured": "Produtos Destacados",
+    "addToCart": "Engadir ao Carro",
+    "buyNow": "Comprar Agora",
+    "outOfStock": "Esgotado",
+    "from": "Desde",
+    "unit": "unidade",
+    "perKg": "por kg",
+    "categories": {
+      "all": "Todos",
+      "fresh": "Frescos",
+      "frozen": "Conxelados",
+      "jam": "Marmeladas",
+      "pack": "Packs",
+      "other": "Outros"
+    },
+    "filters": {
+      "title": "Filtros",
+      "category": "Categoría",
+      "price": "Prezo",
+      "size": "Tamaño",
+      "availability": "Dispoñibilidade"
+    },
+    "sort": {
+      "title": "Ordenar por",
+      "popular": "Máis vendidos",
+      "newest": "Máis novos",
+      "priceAsc": "Prezo: menor a maior",
+      "priceDesc": "Prezo: maior a menor",
+      "nameAsc": "Nome: A-Z"
+    },
+    "details": {
+      "description": "Descrición",
+      "nutrition": "Información Nutricional",
+      "origin": "Orixe e Cultivo",
+      "reviews": "Opinións",
+      "related": "Produtos Relacionados"
+    }
+  },
+  "cart": {
+    "title": "O Teu Carro",
+    "empty": "O teu carro está baleiro",
+    "emptyMessage": "Engade algúns produtos deliciosos!",
+    "continueShopping": "Seguir Comprando",
+    "checkout": "Finalizar Compra",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "discount": "Desconto",
+    "total": "Total",
+    "remove": "Eliminar",
+    "quantity": "Cantidade",
+    "coupon": {
+      "title": "Código de Desconto",
+      "placeholder": "Introduce o teu código",
+      "apply": "Aplicar",
+      "applied": "Cupón aplicado",
+      "invalid": "Código inválido",
+      "remove": "Quitar cupón"
+    },
+    "freeShipping": "Envío gratis!",
+    "freeShippingRemaining": "Fáltanche {amount} para envío gratis"
+  },
+  "checkout": {
+    "title": "Finalizar Compra",
+    "steps": {
+      "customer": "Datos",
+      "address": "Enderezo",
+      "delivery": "Entrega",
+      "payment": "Pago",
+      "review": "Revisar"
+    },
+    "customer": {
+      "title": "Os Teus Datos",
+      "guest": "Continuar como Convidado",
+      "login": "Xa tes conta? Inicia sesión",
+      "register": "Non tes conta? Rexístrate"
+    },
+    "address": {
+      "title": "Enderezo de Entrega",
+      "saved": "Enderezos Gardados",
+      "new": "Novo Enderezo",
+      "street": "Rúa",
+      "number": "Número",
+      "floor": "Piso/Porta",
+      "postalCode": "Código Postal",
+      "city": "Cidade",
+      "province": "Provincia",
+      "notes": "Notas de entrega"
+    },
+    "delivery": {
+      "title": "Data e Hora de Entrega",
+      "date": "Data",
+      "timeSlot": "Horario",
+      "morning": "Mañá (9:00 - 14:00)",
+      "afternoon": "Tarde (16:00 - 21:00)",
+      "zone": "Zona de Entrega",
+      "cost": "Custo de Envío",
+      "free": "Gratis",
+      "estimatedTime": "Tempo estimado"
+    },
+    "payment": {
+      "title": "Método de Pago",
+      "card": "Tarxeta de Crédito/Débito",
+      "bizum": "Bizum",
+      "transfer": "Transferencia Bancaria",
+      "cashOnDelivery": "Contra Reembolso (+2€)",
+      "secure": "Pago 100% seguro"
+    },
+    "review": {
+      "title": "Revisar Pedido",
+      "products": "Produtos",
+      "deliveryInfo": "Información de Entrega",
+      "paymentInfo": "Información de Pago",
+      "terms": "Acepto os termos e condicións",
+      "privacy": "Lin a política de privacidade",
+      "confirm": "Confirmar Pedido"
+    },
+    "confirmation": {
+      "title": "Pedido Confirmado!",
+      "orderNumber": "Número de Pedido",
+      "emailSent": "Enviámosche un email de confirmación",
+      "viewOrder": "Ver Pedido",
+      "continueShopping": "Seguir Comprando"
+    }
+  },
+  "subscriptions": {
+    "title": "Subscricións",
+    "subtitle": "Recibe os teus amorodos frescos automaticamente",
+    "benefits": {
+      "title": "Beneficios",
+      "discount": "10-15% de desconto",
+      "priority": "Entrega prioritaria",
+      "flexibility": "Pausar ou cancelar cando queiras",
+      "exclusive": "Produtos exclusivos"
+    },
+    "plans": {
+      "weekly": "Semanal",
+      "biweekly": "Quincenal",
+      "monthly": "Mensual"
+    },
+    "configure": {
+      "title": "Configura a túa Subscrición",
+      "products": "Selecciona Produtos",
+      "frequency": "Frecuencia",
+      "day": "Día de Entrega",
+      "timeSlot": "Horario",
+      "start": "Data de Inicio"
+    },
+    "manage": {
+      "title": "Xestionar Subscrición",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "cancel": "Cancelar",
+      "edit": "Editar",
+      "skip": "Saltar Entrega"
+    }
+  },
+  "account": {
+    "title": "A Miña Conta",
+    "dashboard": "Panel",
+    "orders": "Os Meus Pedidos",
+    "subscriptions": "As Miñas Subscricións",
+    "addresses": "Enderezos",
+    "favorites": "Favoritos",
+    "loyalty": "Puntos de Fidelidade",
+    "profile": "Perfil",
+    "notifications": "Notificacións",
+    "settings": "Configuración"
+  },
+  "orders": {
+    "title": "Os Meus Pedidos",
+    "empty": "Non tes pedidos aínda",
+    "number": "Pedido",
+    "date": "Data",
+    "status": "Estado",
+    "total": "Total",
+    "details": "Ver Detalles",
+    "track": "Rastrexar",
+    "reorder": "Repetir Pedido",
+    "statuses": {
+      "pending": "Pendente",
+      "confirmed": "Confirmado",
+      "preparing": "Preparando",
+      "shipped": "Enviado",
+      "delivered": "Entregado",
+      "cancelled": "Cancelado"
+    }
+  },
+  "loyalty": {
+    "title": "Programa de Fidelidade",
+    "points": "Puntos",
+    "balance": "O Teu Saldo",
+    "earn": "Como Gañar",
+    "redeem": "Canjear Puntos",
+    "history": "Historial",
+    "tiers": {
+      "bronze": "Bronce",
+      "silver": "Prata",
+      "gold": "Ouro"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Ben vido de volta!",
+      "subtitle": "Inicia sesión na túa conta",
+      "email": "Email",
+      "password": "Contrasinal",
+      "remember": "Lembrarme",
+      "forgot": "Esqueciches?",
+      "submit": "Entrar",
+      "submitting": "Entrando...",
+      "noAccount": "Non tes conta?",
+      "register": "Crear conta",
+      "or": "ou continuar con",
+      "google": "Google",
+      "github": "GitHub",
+      "secure": "Seguro",
+      "validation": {
+        "invalidEmail": "Email inválido",
+        "passwordMin": "O contrasinal debe ter polo menos 6 caracteres"
+      },
+      "error": "Email ou contrasinal incorrectos"
+    },
+    "register": {
+      "title": "Crear Conta",
+      "subtitle": "Únete a nós e disfruta dos mellores amorodos de Galicia",
+      "fullName": "Nome Completo",
+      "firstName": "Nome",
+      "lastName": "Apelido",
+      "email": "Email",
+      "phone": "Teléfono",
+      "password": "Contrasinal",
+      "confirmPassword": "Confirmar Contrasinal",
+      "userType": "Tipo de Conta",
+      "b2c": "Particular",
+      "b2cDescription": "Para uso persoal",
+      "b2b": "Empresa",
+      "b2bDescription": "Prezos maiorista",
+      "companyName": "Nome da Empresa",
+      "companyTaxId": "NIF da Empresa",
+      "terms": "Acepto os termos e condicións",
+      "termsText": "Lin e acepto os",
+      "termsLink": "Termos e Condicións",
+      "privacyLink": "Política de Privacidade",
+      "and": "e a",
+      "marketing": "Quero recibir novidades, ofertas e promocións por email",
+      "submit": "Crear Conta",
+      "submitting": "Creando conta...",
+      "hasAccount": "Xa tes conta?",
+      "login": "Iniciar sesión",
+      "orContinueWith": "ou continuar con",
+      "validation": {
+        "firstNameTooShort": "Nome moi curto",
+        "lastNameTooShort": "Apelido moi curto",
+        "invalidEmail": "Email inválido",
+        "invalidPhone": "Teléfono inválido",
+        "passwordMin": "Mínimo 8 caracteres",
+        "passwordUppercase": "Unha letra maiúscula",
+        "passwordLowercase": "Unha letra minúscula",
+        "passwordNumber": "Un número",
+        "passwordMismatch": "Os contrasinais non coinciden",
+        "acceptTerms": "Debes aceptar os termos"
+      },
+      "error": "Erro ao crear a conta. Téntao de novo."
+    },
+    "forgotPassword": {
+      "title": "Recuperar Contrasinal",
+      "description": "Enviarémosche un email con instrucións para restablecer o teu contrasinal",
+      "email": "Email",
+      "submit": "Enviar instrucións",
+      "back": "Volver ao inicio de sesión"
+    },
+    "verifyEmail": {
+      "title": "Verificar Email",
+      "description": "Verifica o teu email para activar a túa conta",
+      "verifying": "Verificando o teu email...",
+      "success": "¡Email verificado con éxito!",
+      "successDescription": "A túa conta está activa. Serás redirixido ao login.",
+      "error": "Erro na verificación",
+      "expired": "A ligazón expirou. Introduce o teu email para recibir unha nova ligazón:",
+      "noToken": "Ligazón de verificación non atopada",
+      "resend": "Reenviar",
+      "resendSuccess": "¡Email de verificación enviado!"
+    },
+    "resetPassword": {
+      "title": "Redefinir Contrasinal",
+      "description": "Introduce o teu novo contrasinal",
+      "newPassword": "Novo Contrasinal",
+      "confirmPassword": "Confirmar Contrasinal",
+      "submit": "Redefinir Contrasinal",
+      "submitting": "Redefinindo...",
+      "success": "¡Contrasinal redefinido con éxito!",
+      "successDescription": "O teu contrasinal foi cambiado. Serás redirixido ao login.",
+      "invalidLink": "Ligazón inválida ou expirada",
+      "requestNew": "Solicitar nova ligazón"
+    }
+  },
+  "b2b": {
+    "title": "Portal Empresas",
+    "subtitle": "Prezos especiais para profesionais",
+    "hero": {
+      "badge": "B2B",
+      "breadcrumb": "Clientes Empresariais",
+      "home": "Inicio",
+      "title": "Amorodos Premium para o Teu Negocio",
+      "description": "Fornecemos restaurantes, hoteis, supermercados e industrias alimentarias cos mellores amorodos de Galicia. Calidade consistente, entregas fiables e prezos competitivos.",
+      "salesBtn": "Falar con vendas",
+      "quoteBtn": "Pedir orzamento"
+    },
+    "benefits": {
+      "badge": "Vantaxes Exclusivas",
+      "title": "Por que escoller Gota Vermelha?",
+      "subtitle": "Ofrecemos condicións especiais para clientes empresariais, adaptadas ás necesidades do teu negocio.",
+      "items": {
+        "wholesale": {
+          "title": "Prezos Maiorista",
+          "description": "Descontos progresivos ata 30% segundo o volume de compra."
+        },
+        "delivery": {
+          "title": "Entregas Programadas",
+          "description": "Entregas regulares na frecuencia que mellor se adapte ao teu negocio."
+        },
+        "invoice": {
+          "title": "Facturación Mensual",
+          "description": "Pagamento a 30 días con factura única mensual consolidada."
+        },
+        "manager": {
+          "title": "Xestor Dedicado",
+          "description": "Soporte personalizado cun xestor de conta exclusivo."
+        },
+        "quality": {
+          "title": "Garantía de Calidade",
+          "description": "Produtos certificados con trazabilidade completa."
+        },
+        "availability": {
+          "title": "Dispoñibilidade",
+          "description": "Stock garantido durante todo o ano para o teu negocio."
+        }
+      }
+    },
+    "priceTable": {
+      "badge": "Táboa de Prezos",
+      "title": "Prezos por Volume",
+      "subtitle": "Canto maior sexa o volume, maior será o teu desconto. Prezos para Amorodos Premium Clase I.",
+      "headers": {
+        "volume": "Volume Semanal",
+        "discount": "Desconto",
+        "price": "Prezo/kg"
+      },
+      "consult": "Consultar",
+      "note": "Prezos suxeitos a variación estacional. IVE non incluído. Transporte incluído para pedidos superiores a 25kg en Galicia."
+    },
+    "testimonials": {
+      "badge": "Testemuños",
+      "title": "O que din os nosos clientes",
+      "subtitle": "Empresas que xa confían en nós"
+    },
+    "form": {
+      "badge": "Solicita Información",
+      "title": "Interesado en ser cliente B2B?",
+      "subtitle": "Enche o formulario e poñerémonos en contacto contigo en menos de 24h.",
+      "companyName": "Nome da Empresa",
+      "companyNamePlaceholder": "A Túa Empresa S.L.",
+      "nif": "NIF / CIF",
+      "nifPlaceholder": "B12345678",
+      "contactName": "Nome de Contacto",
+      "contactNamePlaceholder": "O teu nome",
+      "email": "Email",
+      "emailPlaceholder": "empresa@email.com",
+      "phone": "Teléfono",
+      "phonePlaceholder": "+34 600 000 000",
+      "businessType": "Tipo de Negocio",
+      "businessTypePlaceholder": "Seleccionar...",
+      "volume": "Volume Mensual Estimado",
+      "volumePlaceholder": "Seleccionar...",
+      "message": "Mensaxe (Opcional)",
+      "messagePlaceholder": "Cóntanos sobre o teu negocio e necesidades...",
+      "submit": "Enviar Solicitude",
+      "submitting": "Enviando...",
+      "privacy": "Ao enviar, aceptas a nosa política de privacidade",
+      "success": {
+        "title": "Solicitude Enviada!",
+        "message": "Grazas polo teu interese. O noso equipo comercial poñerase en contacto contigo en menos de 24 horas.",
+        "returnBtn": "Volver ao inicio"
+      }
+    },
+    "businessTypes": {
+      "restaurant": "Restaurante",
+      "hotel": "Hotel / Catering",
+      "retail": "Retail / Supermercado",
+      "wholesale": "Maiorista",
+      "foodIndustry": "Industria Alimentaria",
+      "other": "Outro"
+    },
+    "volumes": {
+      "small": "5-10 kg/semana",
+      "medium": "10-25 kg/semana",
+      "large": "25-50 kg/semana",
+      "xlarge": "50-100 kg/semana",
+      "xxlarge": "+100 kg/semana"
+    },
+    "cta": {
+      "title": "Prefires falar directamente?",
+      "subtitle": "O noso equipo comercial está dispoñible para atenderte",
+      "phone": "+34 981 123 456",
+      "email": "b2b@gotavermelha.com",
+      "hours": "Lun-Ven: 9:00 - 18:00"
+    },
+    "register": {
+      "title": "Rexistro Empresa",
+      "companyName": "Razón Social",
+      "cif": "CIF",
+      "businessType": "Tipo de Negocio",
+      "fiscalAddress": "Enderezo Fiscal",
+      "volume": "Volume Mensual Estimado"
+    },
+    "dashboard": {
+      "title": "Panel B2B",
+      "orders": "Pedidos do Mes",
+      "spent": "Gasto Total",
+      "invoices": "Facturas",
+      "quickOrder": "Pedido Rápido"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Receitas, consellos e novidades",
+    "categories": {
+      "all": "Todos",
+      "recipe": "Receitas",
+      "sustainability": "Sostibilidade",
+      "tips": "Consellos",
+      "news": "Noticias"
+    },
+    "readMore": "Ler máis",
+    "readingTime": "{minutes} min de lectura",
+    "share": "Compartir",
+    "related": "Artigos Relacionados"
+  },
+  "about": {
+    "title": "Sobre Nós",
+    "story": "A Nosa Historia",
+    "mission": "Misión",
+    "values": "Valores",
+    "team": "O Noso Equipo",
+    "farm": "A Nosa Granxa"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Tes algunha pregunta? Escríbenos",
+    "form": {
+      "name": "Nome",
+      "email": "Email",
+      "subject": "Asunto",
+      "message": "Mensaxe",
+      "submit": "Enviar Mensaxe"
+    },
+    "info": {
+      "address": "Enderezo",
+      "phone": "Teléfono",
+      "email": "Email",
+      "hours": "Horario"
+    }
+  },
+  "footer": {
+    "description": "Amorodos frescos semi-hidropónicos da Galicia. Do campo á túa mesa.",
+    "links": {
+      "shop": "Tenda",
+      "about": "Sobre Nós",
+      "contact": "Contacto",
+      "blog": "Blog",
+      "faq": "Preguntas Frecuentes",
+      "delivery": "Zonas de Entrega"
+    },
+    "legal": {
+      "title": "Legal",
+      "terms": "Termos e Condicións",
+      "privacy": "Política de Privacidade",
+      "cookies": "Política de Cookies",
+      "returns": "Devolucións"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Subscríbete para recibir ofertas exclusivas",
+      "placeholder": "O teu email",
+      "submit": "Subscribirse"
+    },
+    "social": "Síguenos",
+    "copyright": "© {year} Gota Vermelha. Todos os dereitos reservados."
+  },
+  "errors": {
+    "generic": "Ocorreu un erro. Inténtao de novo.",
+    "notFound": "Páxina non atopada",
+    "unauthorized": "Non tes permisos para acceder",
+    "serverError": "Erro do servidor",
+    "networkError": "Erro de conexión"
+  },
+  "validation": {
+    "required": "Este campo é obrigatorio",
+    "email": "Email inválido",
+    "minLength": "Mínimo {min} caracteres",
+    "maxLength": "Máximo {max} caracteres",
+    "passwordMatch": "Os contrasinais non coinciden",
+    "phone": "Teléfono inválido",
+    "postalCode": "Código postal inválido"
+  },
+  "deliveryZones": {
+    "title": "Zonas de Entrega",
+    "subtitle": "Entregamos amorodos frescos en toda Galicia. Verifica se entregamos na túa zona e coñece os nosos horarios.",
+    "checkZone": "Verifica a túa zona",
+    "postalPlaceholder": "Introduce o teu código postal (ex: 15001)",
+    "verify": "Verificar",
+    "weDeliver": "Entregamos na túa zona! 🎉",
+    "deliveryIn": "Entrega en",
+    "freeFrom": "Entrega gratuíta a partir de",
+    "deliveryFee": "Taxa de entrega",
+    "freeAbove": "gratis por riba de",
+    "zoneNotFound": "Zona non atopada",
+    "zoneNotFoundMsg": "De momento non entregamos nesa zona. Contacta connosco para saber cando chegaremos!",
+    "ourZones": "As Nosas Zonas de Entrega",
+    "ourZonesSubtitle": "Cubrimos toda Galicia con entregas regulares. Consulta as condicións para cada zona.",
+    "preferredZone": "⭐ Zona Preferencial",
+    "active": "Activo",
+    "comingSoon": "Proximamente",
+    "minOrder": "Mín.",
+    "deliveryDays": "Días de entrega",
+    "deliveryTimes": "Horarios de Entrega",
+    "deliveryTimesSubtitle": "Elixe o horario que mellor se adapte á túa rutina",
+    "morning": "Mañá",
+    "afternoon": "Tarde",
+    "evening": "Noite",
+    "howItWorks": "Como Funciona",
+    "step1": "Fai o pedido",
+    "step1Desc": "Elixe os teus amorodos favoritos",
+    "step2": "Elixe a data",
+    "step2Desc": "Selecciona día e horario",
+    "step3": "Entregamos",
+    "step3Desc": "Amorodos frescos á túa porta",
+    "step4": "Desfruta",
+    "step4Desc": "Saborea a frescura",
+    "faq": "Preguntas Frecuentes",
+    "faqSubtitle": "Todo sobre as nosas entregas",
+    "readyToOrder": "Listo para Pedir?",
+    "readyToOrderSubtitle": "Amorodos frescos de Galicia entregados directamente na túa casa",
+    "viewProducts": "Ver Produtos"
+  },
+  "subscriptionsPage": {
+    "title": "Amorodos Frescos",
+    "titleHighlight": "Cada Semana",
+    "subtitle": "Subscríbete e recibe os mellores amorodos de Galicia directamente na túa casa. Frescos, saborosos e con desconto exclusivo.",
+    "benefits": "Vantaxes de Ser Subscritor",
+    "discount": "Ata 20% de desconto",
+    "discountDesc": "Aforro garantido en todas as entregas",
+    "priorityDelivery": "Entrega prioritaria",
+    "priorityDeliveryDesc": "Sempre os primeiros en recibir",
+    "flexibility": "Flexibilidade total",
+    "flexibilityDesc": "Pausa ou cancela cando queiras",
+    "gifts": "Agasallos exclusivos",
+    "giftsDesc": "Sorpresas especiais para subscritores",
+    "freshest": "Produto máis fresco",
+    "freshestDesc": "Colleitado especialmente para ti",
+    "doublePoints": "Puntos en dobre",
+    "doublePointsDesc": "Acumula puntos de fidelidade 2x máis rápido",
+    "choosePlan": "Elixe o Teu Plan",
+    "choosePlanSubtitle": "Todos os plans inclúen entrega gratuíta e pódense cancelar en calquera momento",
+    "basic": "Básico",
+    "basicDesc": "Perfecto para probar",
+    "family": "Familiar",
+    "familyDesc": "O máis popular",
+    "premium": "Premium",
+    "premiumDesc": "Para verdadeiros amantes",
+    "mostPopular": "Máis Popular",
+    "perWeek": "/semana",
+    "selected": "Seleccionado",
+    "select": "Seleccionar",
+    "freshStrawberries": "de amorodos frescos",
+    "weeklyDelivery": "Entrega semanal",
+    "totalFlexibility": "Flexibilidade total",
+    "cancelAnytime": "Cancelar en calquera momento",
+    "priorityDeliveryFeature": "Prioridade na entrega",
+    "exclusiveRecipes": "Receitas exclusivas",
+    "surpriseGifts": "Agasallos sorpresa",
+    "freeDelivery": "Entrega prioritaria gratuíta",
+    "exclusiveProducts": "Produtos exclusivos",
+    "earlyAccess": "Acceso anticipado a novidades",
+    "dedicatedSupport": "Soporte dedicado",
+    "configureSubscription": "Configura a Túa Subscrición",
+    "deliveryFrequency": "Frecuencia de Entrega",
+    "weekly": "Semanal",
+    "biweekly": "Quincenal",
+    "monthly": "Mensual",
+    "extraDiscount": "desc. extra",
+    "deliveryDay": "Día de Entrega",
+    "deliveryTime": "Horario de Entrega",
+    "monday": "Luns",
+    "wednesday": "Mércores",
+    "friday": "Venres",
+    "saturday": "Sábado",
+    "morningTime": "Mañá (9h-13h)",
+    "afternoonTime": "Tarde (14h-18h)",
+    "eveningTime": "Noite (18h-21h)",
+    "summary": "Resumo da Subscrición",
+    "plan": "Plan",
+    "frequency": "Frecuencia",
+    "delivery": "Entrega",
+    "totalPerDelivery": "Total por entrega",
+    "additionalSavings": "Aforro adicional de {percent}% por elixir frecuencia {frequency}",
+    "startSubscription": "Iniciar Subscrición",
+    "termsAccept": "Ao subscribirte, aceptas os nosos",
+    "termsOfService": "Termos de Servizo",
+    "and": "e",
+    "privacyPolicy": "Política de Privacidade",
+    "faq": "Preguntas Frecuentes",
+    "faqSubtitle": "Todo o que precisas saber sobre as nosas subscricións",
+    "faqCancel": "Podo cancelar en calquera momento?",
+    "faqCancelAnswer": "Si! Non hai compromiso de permanencia. Podes cancelar, pausar ou modificar a túa subscrición en calquera momento a través da túa conta.",
+    "faqDelivery": "Como funciona a entrega?",
+    "faqDeliveryAnswer": "Entregamos directamente na túa dirección no día e horario elixidos. Recibirás unha notificación cando a entrega estea a camiño.",
+    "faqChangePlan": "Podo cambiar o meu plan?",
+    "faqChangePlanAnswer": "Si, podes facer upgrade ou downgrade do teu plan en calquera momento. O cambio aplicarase na próxima entrega.",
+    "faqNotHome": "E se non estou na casa?",
+    "faqNotHomeAnswer": "Podes deixar instrucións especiais para a entrega ou reprogramar para outro día a través da app ou web.",
+    "faqFresh": "Os amorodos sempre son frescos?",
+    "faqFreshAnswer": "Absolutamente! Os nosos amorodos colléitanse o día da entrega ou o día anterior, garantindo máxima frescura.",
+    "ctaTitle": "Comeza Hoxe e Gaña 10% Extra",
+    "ctaSubtitle": "Na túa primeira subscrición, ofrecémosche un desconto adicional do 10%. Usa o código PRIMEIRA10 no checkout.",
+    "startNow": "Comezar Agora",
+    "talkToUs": "Falar Connosco"
+  },
+  "b2bDashboard": {
+    "title": "Dashboard",
+    "settings": "Configuración",
+    "newOrder": "Novo Pedido",
+    "nif": "NIF",
+    "discount": "Desconto",
+    "totalPurchased": "Total Comprado",
+    "ordersThisMonth": "Pedidos Este Mes",
+    "kgPurchased": "Kg Comprados",
+    "totalSavings": "Aforro Total",
+    "recentOrders": "Pedidos Recentes",
+    "viewAll": "Ver todos",
+    "order": "Pedido",
+    "products": "Produtos",
+    "total": "Total",
+    "status": "Estado",
+    "delivered": "Entregado",
+    "processing": "En proceso",
+    "scheduled": "Programado",
+    "scheduledDeliveries": "Entregas Programadas",
+    "manageDeliveries": "Xestionar entregas",
+    "scheduleNew": "Programar Nova Entrega",
+    "accountManager": "O Teu Xestor de Conta",
+    "contactManager": "Contactar Xestor",
+    "creditLine": "Liña de Crédito",
+    "used": "Utilizado",
+    "paymentTerms": "Prazo de pago",
+    "pendingInvoices": "Facturas Pendentes",
+    "dueDate": "Vence",
+    "noPendingInvoices": "Sen facturas pendentes",
+    "viewAllInvoices": "Ver todas as facturas",
+    "quickActions": "Accións Rápidas",
+    "repeatLastOrder": "Repetir Último Pedido",
+    "exportHistory": "Exportar Historial",
+    "requestQuote": "Solicitar Orzamento"
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Termos e Condicións",
+      "breadcrumb": "Termos e Condicións",
+      "title": "Termos e Condicións de Uso",
+      "lastUpdated": "Última actualización",
+      "index": "Índice",
+      "sections": {
+        "intro": {
+          "title": "1. Introdución",
+          "content": "Benvido a Gota Vermelha. Estes termos e condicións rexen o uso do noso sitio web e a compra de produtos. Ao acceder ou utilizar os nosos servizos, vostede acepta estar vinculado por estes termos."
+        },
+        "definitions": {
+          "title": "2. Definicións",
+          "content": "\"Sitio\" refírese a gotavermelha.com. \"Usuario\" refírese a calquera persoa que acceda ao sitio. \"Produtos\" refírese aos amorodos e produtos relacionados que vendemos. \"Nós\" refírese a Gota Vermelha."
+        },
+        "account": {
+          "title": "3. Conta de Usuario",
+          "content": "Para realizar compras, debe crear unha conta proporcionando información precisa e actualizada. É responsable de manter a confidencialidade da súa conta e contrasinal."
+        },
+        "orders": {
+          "title": "4. Pedidos e Pagamentos",
+          "content": "Todos os pedidos están suxeitos a dispoñibilidade. Os prezos poden cambiar sen previo aviso. Aceptamos varios métodos de pagamento seguros. A confirmación do pedido enviarase por correo electrónico."
+        },
+        "delivery": {
+          "title": "5. Entregas",
+          "content": "Realizamos entregas nas zonas especificadas. Os tempos de entrega son estimados. Non somos responsables de atrasos causados por circunstancias fóra do noso control."
+        },
+        "returns": {
+          "title": "6. Devolucións",
+          "content": "Debido á natureza perecedeira dos nosos produtos, as devolucións só se aceptan se o produto chega danado ou non cumpre cos estándares de calidade. Contacte connosco dentro das 24 horas."
+        },
+        "subscriptions": {
+          "title": "7. Subscricións",
+          "content": "As subscricións renóvanse automaticamente. Pode cancelar en calquera momento antes do próximo ciclo de facturación. Os reembolsos non se emiten por períodos parciais."
+        },
+        "intellectual": {
+          "title": "8. Propiedade Intelectual",
+          "content": "Todo o contido do sitio, incluídas imaxes, textos e logotipos, está protexido por dereitos de autor. Non se permite a reprodución sen autorización escrita."
+        },
+        "liability": {
+          "title": "9. Limitación de Responsabilidade",
+          "content": "Non seremos responsables de danos indirectos, incidentais ou consecuentes. A nosa responsabilidade máxima limítase ao valor da compra."
+        },
+        "modifications": {
+          "title": "10. Modificacións",
+          "content": "Reservámonos o dereito de modificar estes termos en calquera momento. Os cambios entrarán en vigor inmediatamente despois da súa publicación."
+        },
+        "law": {
+          "title": "11. Lei Aplicable",
+          "content": "Estes termos réxense polas leis de España. Calquera disputa resolverase nos tribunais da Coruña."
+        },
+        "contact": {
+          "title": "12. Contacto",
+          "content": "Para calquera consulta sobre estes termos, contáctenos en legal@gotavermelha.com ou a través do noso formulario de contacto."
+        }
+      },
+      "relatedLinks": "Ligazóns Relacionadas",
+      "privacyLink": "Política de Privacidade",
+      "cookiesLink": "Política de Cookies",
+      "returnsLink": "Política de Devolucións"
+    },
+    "privacy": {
+      "pageTitle": "Política de Privacidade",
+      "breadcrumb": "Política de Privacidade",
+      "title": "Política de Privacidade",
+      "lastUpdated": "Última actualización",
+      "index": "Índice",
+      "sections": {
+        "controller": {
+          "title": "1. Responsable do Tratamento",
+          "content": "Gota Vermelha, con domicilio na Coruña, Galicia, España, é o responsable do tratamento dos seus datos persoais. Pode contactarnos en privacy@gotavermelha.com."
+        },
+        "dataCollected": {
+          "title": "2. Datos Recollidos",
+          "content": "Recollemos datos de identificación (nome, email, teléfono), datos de entrega (enderezo), datos de pagamento (procesados de forma segura por terceiros), e datos de navegación (cookies, IP)."
+        },
+        "purposes": {
+          "title": "3. Finalidades",
+          "content": "Utilizamos os seus datos para: procesar pedidos, xestionar entregas, enviar comunicacións comerciais (co seu consentimento), mellorar os nosos servizos e cumprir obrigas legais."
+        },
+        "legalBasis": {
+          "title": "4. Base Legal",
+          "content": "O tratamento baséase en: execución do contrato (pedidos), consentimento (marketing), interese lexítimo (mellora do servizo) e obriga legal (facturación)."
+        },
+        "retention": {
+          "title": "5. Conservación",
+          "content": "Conservamos os seus datos durante a relación comercial e posteriormente segundo os prazos legais (facturas: 6 anos, datos de navegación: 2 anos)."
+        },
+        "sharing": {
+          "title": "6. Compartición de Datos",
+          "content": "Compartimos datos con: empresas de transporte, procesadores de pagamento, provedores de servizos IT. Non vendemos os seus datos a terceiros."
+        },
+        "rights": {
+          "title": "7. Os Seus Dereitos",
+          "content": "Ten dereito a acceder, rectificar, suprimir, portar e opoñerse ao tratamento dos seus datos. Pode exercer estes dereitos en privacy@gotavermelha.com."
+        },
+        "security": {
+          "title": "8. Seguridade",
+          "content": "Implementamos medidas técnicas e organizativas para protexer os seus datos: cifrado SSL, acceso restrinxido, copias de seguridade periódicas."
+        },
+        "cookies": {
+          "title": "9. Cookies",
+          "content": "Utilizamos cookies para mellorar a súa experiencia. Consulte a nosa Política de Cookies para máis información sobre os tipos e como xestionalas."
+        },
+        "changes": {
+          "title": "10. Cambios",
+          "content": "Podemos actualizar esta política. Notificarémoslle cambios significativos por email ou mediante aviso no sitio."
+        }
+      },
+      "relatedLinks": "Ligazóns Relacionadas",
+      "termsLink": "Termos e Condicións",
+      "cookiesLink": "Política de Cookies",
+      "contactLink": "Contacto"
+    },
+    "faq": {
+      "pageTitle": "Preguntas Frecuentes",
+      "breadcrumb": "FAQ",
+      "title": "Preguntas Frecuentes",
+      "subtitle": "Atopa respostas ás preguntas máis comúns",
+      "searchPlaceholder": "Buscar preguntas...",
+      "categories": {
+        "orders": "Pedidos",
+        "delivery": "Entregas",
+        "products": "Produtos",
+        "subscriptions": "Subscricións",
+        "account": "Conta",
+        "payment": "Pagamentos"
+      },
+      "questions": {
+        "orders": {
+          "q1": "Como fago un pedido?",
+          "a1": "Podes facer un pedido directamente na nosa web. Simplemente engade os produtos ao carro, introduce o teu enderezo de entrega e completa o pagamento de forma segura.",
+          "q2": "Podo modificar o meu pedido?",
+          "a2": "Podes modificar o teu pedido dentro das 2 horas posteriores á confirmación. Despois, contacta co noso servizo de atención ao cliente.",
+          "q3": "Como cancelo un pedido?",
+          "a3": "Para cancelar un pedido, accede á túa conta, vai a 'Os Meus Pedidos' e selecciona 'Cancelar'. Se xa está en preparación, contacta connosco."
+        },
+        "delivery": {
+          "q1": "Cales son as zonas de entrega?",
+          "a1": "Actualmente entregamos na Coruña cidade e arredores. Consulta a nosa páxina de zonas de entrega para ver se chegamos ao teu enderezo.",
+          "q2": "Canto tarda a entrega?",
+          "a2": "As entregas realízanse en 24-48 horas. Os pedidos realizados antes das 14:00 entréganse ao día seguinte.",
+          "q3": "Canto custa o envío?",
+          "a3": "O envío é gratuíto para pedidos superiores a 25€. Para pedidos inferiores, o custo é de 3,50€."
+        },
+        "products": {
+          "q1": "Como se cultivan os amorodos?",
+          "a1": "Os nosos amorodos cultívanse en semi-hidroponía, un método sustentable que reduce o uso de auga e pesticidas, garantindo amorodos máis saborosos e ecolóxicos.",
+          "q2": "Canto duran os amorodos frescos?",
+          "a2": "Recomendamos consumir os amorodos frescos en 3-5 días. Gárdaos no frigorífico sen lavar ata o momento de consumir.",
+          "q3": "Ofrecen produtos orgánicos?",
+          "a3": "Si, todos os nosos amorodos son cultivados de forma sustentable con prácticas respectuosas co medio ambiente."
+        },
+        "subscriptions": {
+          "q1": "Como funcionan as subscricións?",
+          "a1": "Elixe a frecuencia (semanal, quincenal ou mensual) e o tamaño do pack. Recibirás amorodos frescos automaticamente cun 15% de desconto.",
+          "q2": "Podo pausar a miña subscrición?",
+          "a2": "Si, podes pausar a túa subscrición en calquera momento desde a túa conta. Tamén podes saltar entregas específicas.",
+          "q3": "Hai compromiso de permanencia?",
+          "a3": "Non, podes cancelar a túa subscrición cando queiras sen penalización."
+        },
+        "account": {
+          "q1": "Como creo unha conta?",
+          "a1": "Fai clic en 'Rexistrarse' na esquina superior dereita. Podes rexistrarte co teu email ou usar Google/Apple para un rexistro máis rápido.",
+          "q2": "Como recupero o meu contrasinal?",
+          "a2": "Na páxina de inicio de sesión, fai clic en 'Esqueciches o teu contrasinal?' e introduce o teu email para recibir unha ligazón de recuperación.",
+          "q3": "Como elimino a miña conta?",
+          "a3": "Podes solicitar a eliminación da túa conta contactando con privacy@gotavermelha.com. Procesaremos a túa solicitude en 48 horas."
+        },
+        "payment": {
+          "q1": "Que métodos de pagamento aceptan?",
+          "a1": "Aceptamos tarxetas de crédito/débito (Visa, Mastercard, American Express), PayPal, Apple Pay, Google Pay e transferencia bancaria.",
+          "q2": "É seguro pagar na web?",
+          "a2": "Si, utilizamos cifrado SSL e procesamos os pagamentos a través de Stripe, un dos procesadores máis seguros do mundo.",
+          "q3": "Podo pagar contra reembolso?",
+          "a3": "Actualmente non ofrecemos pagamento contra reembolso. Todos os pagamentos deben realizarse online antes da entrega."
+        }
+      },
+      "stillHaveQuestions": "Aínda tes preguntas?",
+      "contactUs": "Contáctanos",
+      "contactDescription": "O noso equipo está dispoñible de luns a venres de 9:00 a 18:00"
+    },
+    "returns": {
+      "pageTitle": "Política de Devolucións",
+      "breadcrumb": "Devolucións",
+      "title": "Política de Devolucións",
+      "subtitle": "A túa satisfacción é a nosa prioridade",
+      "guarantee": {
+        "title": "Garantía de Frescura",
+        "description": "Se non estás 100% satisfeito coa calidade dos nosos amorodos, solucionámoscho."
+      },
+      "sections": {
+        "freshProducts": {
+          "title": "Produtos Frescos",
+          "content": "Debido á natureza perecedeira dos nosos amorodos frescos, non aceptamos devolucións estándar. Non obstante, se o produto chega danado, en mal estado ou non cumpre cos nosos estándares de calidade, ofrecémosche:",
+          "options": {
+            "refund": "Reembolso completo",
+            "replacement": "Envío de substitución sen custo",
+            "credit": "Crédito na túa conta para futuras compras"
+          }
+        },
+        "howTo": {
+          "title": "Como Solicitar unha Devolución",
+          "steps": {
+            "step1": {
+              "title": "Contacta en 24h",
+              "description": "Envíanos un email ou chámanos dentro das 24 horas seguintes á recepción do pedido."
+            },
+            "step2": {
+              "title": "Envía Fotos",
+              "description": "Achega fotos do produto e a embalaxe para que poidamos avaliar o problema."
+            },
+            "step3": {
+              "title": "Espera Confirmación",
+              "description": "Responderémosche en menos de 24 horas coa solución máis axeitada."
+            },
+            "step4": {
+              "title": "Recibe a túa Solución",
+              "description": "Procesaremos o reembolso ou enviaremos a substitución o antes posible."
+            }
+          }
+        },
+        "otherProducts": {
+          "title": "Outros Produtos",
+          "content": "Para produtos non perecedeiros (marmeladas, conservas), tes 14 días desde a recepción para solicitar unha devolución. O produto debe estar sen abrir e na súa embalaxe orixinal."
+        },
+        "subscriptions": {
+          "title": "Subscricións",
+          "content": "Podes cancelar a túa subscrición en calquera momento. Non se emiten reembolsos por entregas xa realizadas. Se cancelas antes do próximo ciclo, non se che cobrará."
+        },
+        "exclusions": {
+          "title": "Exclusións",
+          "content": "Non se aceptan devolucións por: produtos consumidos parcialmente, danos causados por almacenamento inadecuado, ou preferencias persoais de sabor."
+        }
+      },
+      "contact": {
+        "title": "Necesitas Axuda?",
+        "description": "Estamos aquí para axudarche",
+        "email": "devolucions@gotavermelha.com",
+        "phone": "+34 981 XXX XXX",
+        "hours": "Luns a Venres: 9:00 - 18:00"
+      }
+    }
+  }
+}

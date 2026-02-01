@@ -1,0 +1,986 @@
+{
+  "common": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "blog": "Blog",
+    "login": "Login",
+    "register": "Register",
+    "cart": "Cart",
+    "account": "My Account",
+    "logout": "Logout",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "nav": {
+    "subscriptions": "Subscriptions",
+    "b2b": "Business",
+    "recipes": "Recipes",
+    "delivery": "Delivery Zones",
+    "personalAccount": "Personal Account",
+    "businessAccount": "Business Account",
+    "myOrders": "My Orders",
+    "favorites": "Favorites",
+    "points": "My Points",
+    "b2bDashboard": "B2B Dashboard",
+    "invoices": "Invoices",
+    "adminPanel": "Admin Panel",
+    "manageProducts": "Manage Products",
+    "manageClients": "Manage Clients",
+    "addresses": "Addresses",
+    "paymentMethods": "Payment Methods",
+    "admin": "Administration"
+  },
+  "hero": {
+    "title": "Fresh Strawberries from Galicia",
+    "subtitle": "Grown with love using semi-hydroponic methods. From farm to table in 24 hours.",
+    "cta": "Shop Now",
+    "ctaSecondary": "View Subscriptions"
+  },
+  "features": {
+    "fresh": {
+      "title": "Ultra Fresh",
+      "description": "Harvested on delivery day"
+    },
+    "sustainable": {
+      "title": "Sustainable",
+      "description": "Eco-friendly semi-hydroponic farming"
+    },
+    "local": {
+      "title": "Local",
+      "description": "Produced locally in Galicia"
+    },
+    "fast": {
+      "title": "Fast Delivery",
+      "description": "24h in A Coruña city"
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "featured": "Featured Products",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "outOfStock": "Out of Stock",
+    "from": "From",
+    "unit": "unit",
+    "perKg": "per kg",
+    "categories": {
+      "all": "All",
+      "fresh": "Fresh",
+      "frozen": "Frozen",
+      "jam": "Jams",
+      "pack": "Packs",
+      "other": "Other"
+    },
+    "filters": {
+      "title": "Filters",
+      "category": "Category",
+      "price": "Price",
+      "size": "Size",
+      "availability": "Availability"
+    },
+    "sort": {
+      "title": "Sort by",
+      "popular": "Most Popular",
+      "newest": "Newest",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "nameAsc": "Name: A-Z"
+    },
+    "details": {
+      "description": "Description",
+      "nutrition": "Nutrition Facts",
+      "origin": "Origin & Farming",
+      "reviews": "Reviews",
+      "related": "Related Products"
+    }
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyMessage": "Add some delicious products!",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "discount": "Discount",
+    "total": "Total",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "coupon": {
+      "title": "Discount Code",
+      "placeholder": "Enter your code",
+      "apply": "Apply",
+      "applied": "Coupon applied",
+      "invalid": "Invalid code",
+      "remove": "Remove coupon"
+    },
+    "freeShipping": "Free shipping!",
+    "freeShippingRemaining": "You're {amount} away from free shipping"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "steps": {
+      "customer": "Details",
+      "address": "Address",
+      "delivery": "Delivery",
+      "payment": "Payment",
+      "review": "Review"
+    },
+    "customer": {
+      "title": "Your Details",
+      "guest": "Continue as Guest",
+      "login": "Already have an account? Login",
+      "register": "Don't have an account? Register"
+    },
+    "address": {
+      "title": "Delivery Address",
+      "saved": "Saved Addresses",
+      "new": "New Address",
+      "street": "Street",
+      "number": "Number",
+      "floor": "Floor/Door",
+      "postalCode": "Postal Code",
+      "city": "City",
+      "province": "Province",
+      "notes": "Delivery notes"
+    },
+    "delivery": {
+      "title": "Delivery Date & Time",
+      "date": "Date",
+      "timeSlot": "Time Slot",
+      "morning": "Morning (9:00 - 14:00)",
+      "afternoon": "Afternoon (16:00 - 21:00)",
+      "zone": "Delivery Zone",
+      "cost": "Shipping Cost",
+      "free": "Free",
+      "estimatedTime": "Estimated time"
+    },
+    "payment": {
+      "title": "Payment Method",
+      "card": "Credit/Debit Card",
+      "bizum": "Bizum",
+      "transfer": "Bank Transfer",
+      "cashOnDelivery": "Cash on Delivery (+€2)",
+      "secure": "100% secure payment"
+    },
+    "review": {
+      "title": "Review Order",
+      "products": "Products",
+      "deliveryInfo": "Delivery Information",
+      "paymentInfo": "Payment Information",
+      "terms": "I accept the terms and conditions",
+      "privacy": "I have read the privacy policy",
+      "confirm": "Confirm Order"
+    },
+    "confirmation": {
+      "title": "Order Confirmed!",
+      "orderNumber": "Order Number",
+      "emailSent": "We've sent you a confirmation email",
+      "viewOrder": "View Order",
+      "continueShopping": "Continue Shopping"
+    }
+  },
+  "subscriptions": {
+    "title": "Subscriptions",
+    "subtitle": "Get your fresh strawberries delivered automatically",
+    "benefits": {
+      "title": "Benefits",
+      "discount": "10-15% discount",
+      "priority": "Priority delivery",
+      "flexibility": "Pause or cancel anytime",
+      "exclusive": "Exclusive products"
+    },
+    "plans": {
+      "weekly": "Weekly",
+      "biweekly": "Biweekly",
+      "monthly": "Monthly"
+    },
+    "configure": {
+      "title": "Configure Your Subscription",
+      "products": "Select Products",
+      "frequency": "Frequency",
+      "day": "Delivery Day",
+      "timeSlot": "Time Slot",
+      "start": "Start Date"
+    },
+    "manage": {
+      "title": "Manage Subscription",
+      "pause": "Pause",
+      "resume": "Resume",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "skip": "Skip Delivery"
+    }
+  },
+  "account": {
+    "title": "My Account",
+    "dashboard": "Dashboard",
+    "orders": "My Orders",
+    "subscriptions": "My Subscriptions",
+    "addresses": "Addresses",
+    "favorites": "Favorites",
+    "loyalty": "Loyalty Points",
+    "profile": "Profile",
+    "notifications": "Notifications",
+    "settings": "Settings"
+  },
+  "orders": {
+    "title": "My Orders",
+    "empty": "You don't have any orders yet",
+    "number": "Order",
+    "date": "Date",
+    "status": "Status",
+    "total": "Total",
+    "details": "View Details",
+    "track": "Track",
+    "reorder": "Reorder",
+    "statuses": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "preparing": "Preparing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
+  "loyalty": {
+    "title": "Loyalty Program",
+    "points": "Points",
+    "balance": "Your Balance",
+    "earn": "How to Earn",
+    "redeem": "Redeem Points",
+    "history": "History",
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Silver",
+      "gold": "Gold"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back!",
+      "subtitle": "Login to your account",
+      "email": "Email",
+      "password": "Password",
+      "remember": "Remember me",
+      "forgot": "Forgot?",
+      "submit": "Login",
+      "submitting": "Logging in...",
+      "noAccount": "Don't have an account?",
+      "register": "Create account",
+      "or": "or continue with",
+      "google": "Google",
+      "github": "GitHub",
+      "secure": "Secure",
+      "validation": {
+        "invalidEmail": "Invalid email",
+        "passwordMin": "Password must be at least 6 characters"
+      },
+      "error": "Incorrect email or password"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join us and enjoy the best strawberries from Galicia",
+      "fullName": "Full Name",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "userType": "Account Type",
+      "b2c": "Individual",
+      "b2cDescription": "For personal use",
+      "b2b": "Business",
+      "b2bDescription": "Wholesale prices",
+      "companyName": "Company Name",
+      "companyTaxId": "Company Tax ID",
+      "terms": "I accept the terms and conditions",
+      "termsText": "I have read and accept the",
+      "termsLink": "Terms and Conditions",
+      "privacyLink": "Privacy Policy",
+      "and": "and the",
+      "marketing": "I want to receive news, offers and promotions by email",
+      "submit": "Create Account",
+      "submitting": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "login": "Login",
+      "orContinueWith": "or continue with",
+      "validation": {
+        "firstNameTooShort": "First name too short",
+        "lastNameTooShort": "Last name too short",
+        "invalidEmail": "Invalid email",
+        "invalidPhone": "Invalid phone",
+        "passwordMin": "Minimum 8 characters",
+        "passwordUppercase": "One uppercase letter",
+        "passwordLowercase": "One lowercase letter",
+        "passwordNumber": "One number",
+        "passwordMismatch": "Passwords do not match",
+        "acceptTerms": "You must accept the terms"
+      },
+      "error": "Error creating account. Please try again."
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "description": "We'll send you an email with instructions to reset your password",
+      "email": "Email",
+      "submit": "Send instructions",
+      "back": "Back to login"
+    },
+    "verifyEmail": {
+      "title": "Verify Email",
+      "description": "Verify your email to activate your account",
+      "verifying": "Verifying your email...",
+      "success": "Email verified successfully!",
+      "successDescription": "Your account is now active. You will be redirected to login.",
+      "error": "Verification error",
+      "expired": "The link has expired. Enter your email to receive a new link:",
+      "noToken": "Verification link not found",
+      "resend": "Resend",
+      "resendSuccess": "Verification email sent!"
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "description": "Enter your new password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Reset Password",
+      "submitting": "Resetting...",
+      "success": "Password reset successfully!",
+      "successDescription": "Your password has been changed. You will be redirected to login.",
+      "invalidLink": "Invalid or expired link",
+      "requestNew": "Request new link"
+    }
+  },
+  "b2b": {
+    "title": "Business Portal",
+    "subtitle": "Special prices for professionals",
+    "hero": {
+      "badge": "B2B",
+      "breadcrumb": "Business Clients",
+      "home": "Home",
+      "title": "Premium Strawberries for Your Business",
+      "description": "We supply restaurants, hotels, supermarkets and food industries with the best strawberries from Galicia. Consistent quality, reliable deliveries and competitive prices.",
+      "salesBtn": "Talk to sales",
+      "quoteBtn": "Request quote"
+    },
+    "benefits": {
+      "badge": "Exclusive Benefits",
+      "title": "Why choose Gota Vermelha?",
+      "subtitle": "We offer special conditions for business clients, adapted to your business needs.",
+      "items": {
+        "wholesale": {
+          "title": "Wholesale Prices",
+          "description": "Progressive discounts up to 30% based on purchase volume."
+        },
+        "delivery": {
+          "title": "Scheduled Deliveries",
+          "description": "Regular deliveries at the frequency that best suits your business."
+        },
+        "invoice": {
+          "title": "Monthly Billing",
+          "description": "30-day payment with single consolidated monthly invoice."
+        },
+        "manager": {
+          "title": "Dedicated Manager",
+          "description": "Personalized support with an exclusive account manager."
+        },
+        "quality": {
+          "title": "Quality Guarantee",
+          "description": "Certified products with complete traceability."
+        },
+        "availability": {
+          "title": "Availability",
+          "description": "Guaranteed stock throughout the year for your business."
+        }
+      }
+    },
+    "priceTable": {
+      "badge": "Price Table",
+      "title": "Volume Pricing",
+      "subtitle": "The higher the volume, the greater your discount. Prices for Premium Class I Strawberries.",
+      "headers": {
+        "volume": "Weekly Volume",
+        "discount": "Discount",
+        "price": "Price/kg"
+      },
+      "consult": "Consult",
+      "note": "Prices subject to seasonal variation. VAT not included. Transport included for orders over 25kg in Galicia."
+    },
+    "testimonials": {
+      "badge": "Testimonials",
+      "title": "What our clients say",
+      "subtitle": "Companies that already trust us"
+    },
+    "form": {
+      "badge": "Request Information",
+      "title": "Interested in being a B2B client?",
+      "subtitle": "Fill out the form and we'll contact you within 24h.",
+      "companyName": "Company Name",
+      "companyNamePlaceholder": "Your Company Ltd.",
+      "nif": "Tax ID",
+      "nifPlaceholder": "B12345678",
+      "contactName": "Contact Name",
+      "contactNamePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "company@email.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+34 600 000 000",
+      "businessType": "Business Type",
+      "businessTypePlaceholder": "Select...",
+      "volume": "Estimated Monthly Volume",
+      "volumePlaceholder": "Select...",
+      "message": "Message (Optional)",
+      "messagePlaceholder": "Tell us about your business and needs...",
+      "submit": "Send Request",
+      "submitting": "Sending...",
+      "privacy": "By submitting, you accept our privacy policy",
+      "success": {
+        "title": "Request Sent!",
+        "message": "Thank you for your interest. Our sales team will contact you within 24 hours.",
+        "returnBtn": "Back to home"
+      }
+    },
+    "businessTypes": {
+      "restaurant": "Restaurant",
+      "hotel": "Hotel / Catering",
+      "retail": "Retail / Supermarket",
+      "wholesale": "Wholesaler",
+      "foodIndustry": "Food Industry",
+      "other": "Other"
+    },
+    "volumes": {
+      "small": "5-10 kg/week",
+      "medium": "10-25 kg/week",
+      "large": "25-50 kg/week",
+      "xlarge": "50-100 kg/week",
+      "xxlarge": "+100 kg/week"
+    },
+    "cta": {
+      "title": "Prefer to talk directly?",
+      "subtitle": "Our sales team is available to assist you",
+      "phone": "+34 981 123 456",
+      "email": "b2b@gotavermelha.com",
+      "hours": "Mon-Fri: 9:00 - 18:00"
+    },
+    "register": {
+      "title": "Business Registration",
+      "companyName": "Company Name",
+      "cif": "Tax ID",
+      "businessType": "Business Type",
+      "fiscalAddress": "Fiscal Address",
+      "volume": "Estimated Monthly Volume"
+    },
+    "dashboard": {
+      "title": "B2B Dashboard",
+      "orders": "Monthly Orders",
+      "spent": "Total Spent",
+      "invoices": "Invoices",
+      "quickOrder": "Quick Order"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Recipes, tips and news",
+    "categories": {
+      "all": "All",
+      "recipe": "Recipes",
+      "sustainability": "Sustainability",
+      "tips": "Tips",
+      "news": "News"
+    },
+    "readMore": "Read more",
+    "readingTime": "{minutes} min read",
+    "share": "Share",
+    "related": "Related Articles"
+  },
+  "about": {
+    "title": "About Us",
+    "story": "Our Story",
+    "mission": "Mission",
+    "values": "Values",
+    "team": "Our Team",
+    "farm": "Our Farm"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have any questions? Write to us",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Hours"
+    }
+  },
+  "footer": {
+    "description": "Fresh semi-hydroponic strawberries from Galicia. From farm to table.",
+    "links": {
+      "shop": "Shop",
+      "about": "About Us",
+      "contact": "Contact",
+      "blog": "Blog",
+      "faq": "FAQ",
+      "delivery": "Delivery Zones"
+    },
+    "legal": {
+      "title": "Legal",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "cookies": "Cookie Policy",
+      "returns": "Returns"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Subscribe to receive exclusive offers",
+      "placeholder": "Your email",
+      "submit": "Subscribe"
+    },
+    "social": "Follow Us",
+    "copyright": "© {year} Gota Vermelha. All rights reserved."
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "notFound": "Page not found",
+    "unauthorized": "You don't have permission to access",
+    "serverError": "Server error",
+    "networkError": "Connection error"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Invalid email",
+    "minLength": "Minimum {min} characters",
+    "maxLength": "Maximum {max} characters",
+    "passwordMatch": "Passwords don't match",
+    "phone": "Invalid phone",
+    "postalCode": "Invalid postal code"
+  },
+  "deliveryZones": {
+    "title": "Delivery Zones",
+    "subtitle": "We deliver fresh strawberries throughout Galicia. Check if we deliver to your area and learn about our schedules.",
+    "checkZone": "Check your zone",
+    "postalPlaceholder": "Enter your postal code (e.g., 15001)",
+    "verify": "Verify",
+    "weDeliver": "We deliver to your area! 🎉",
+    "deliveryIn": "Delivery in",
+    "freeFrom": "Free delivery from",
+    "deliveryFee": "Delivery fee",
+    "freeAbove": "free above",
+    "zoneNotFound": "Zone not found",
+    "zoneNotFoundMsg": "We don't deliver to that area yet. Contact us to find out when we'll arrive!",
+    "ourZones": "Our Delivery Zones",
+    "ourZonesSubtitle": "We cover all of Galicia with regular deliveries. Check the conditions for each zone.",
+    "preferredZone": "⭐ Preferred Zone",
+    "active": "Active",
+    "comingSoon": "Coming Soon",
+    "minOrder": "Min.",
+    "deliveryDays": "Delivery days",
+    "deliveryTimes": "Delivery Times",
+    "deliveryTimesSubtitle": "Choose the time that best fits your routine",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "howItWorks": "How It Works",
+    "step1": "Place order",
+    "step1Desc": "Choose your favorite strawberries",
+    "step2": "Choose date",
+    "step2Desc": "Select day and time",
+    "step3": "We deliver",
+    "step3Desc": "Fresh strawberries at your door",
+    "step4": "Enjoy",
+    "step4Desc": "Savor the freshness",
+    "faq": "Frequently Asked Questions",
+    "faqSubtitle": "Everything about our deliveries",
+    "readyToOrder": "Ready to Order?",
+    "readyToOrderSubtitle": "Fresh strawberries from Galicia delivered directly to your home",
+    "viewProducts": "View Products"
+  },
+  "subscriptionsPage": {
+    "title": "Fresh Strawberries",
+    "titleHighlight": "Every Week",
+    "subtitle": "Subscribe and receive the best strawberries from Galicia directly at your home. Fresh, tasty, and with exclusive discounts.",
+    "benefits": "Subscriber Benefits",
+    "discount": "Up to 20% discount",
+    "discountDesc": "Guaranteed savings on all deliveries",
+    "priorityDelivery": "Priority delivery",
+    "priorityDeliveryDesc": "Always first to receive",
+    "flexibility": "Total flexibility",
+    "flexibilityDesc": "Pause or cancel whenever you want",
+    "gifts": "Exclusive gifts",
+    "giftsDesc": "Special surprises for subscribers",
+    "freshest": "Freshest product",
+    "freshestDesc": "Harvested especially for you",
+    "doublePoints": "Double points",
+    "doublePointsDesc": "Earn loyalty points 2x faster",
+    "choosePlan": "Choose Your Plan",
+    "choosePlanSubtitle": "All plans include free delivery and can be cancelled anytime",
+    "basic": "Basic",
+    "basicDesc": "Perfect for trying",
+    "family": "Family",
+    "familyDesc": "Most popular",
+    "premium": "Premium",
+    "premiumDesc": "For true lovers",
+    "mostPopular": "Most Popular",
+    "perWeek": "/week",
+    "selected": "Selected",
+    "select": "Select",
+    "freshStrawberries": "fresh strawberries",
+    "weeklyDelivery": "Weekly delivery",
+    "totalFlexibility": "Total flexibility",
+    "cancelAnytime": "Cancel anytime",
+    "priorityDeliveryFeature": "Priority delivery",
+    "exclusiveRecipes": "Exclusive recipes",
+    "surpriseGifts": "Surprise gifts",
+    "freeDelivery": "Free priority delivery",
+    "exclusiveProducts": "Exclusive products",
+    "earlyAccess": "Early access to new products",
+    "dedicatedSupport": "Dedicated support",
+    "configureSubscription": "Configure Your Subscription",
+    "deliveryFrequency": "Delivery Frequency",
+    "weekly": "Weekly",
+    "biweekly": "Biweekly",
+    "monthly": "Monthly",
+    "extraDiscount": "extra discount",
+    "deliveryDay": "Delivery Day",
+    "deliveryTime": "Delivery Time",
+    "monday": "Monday",
+    "wednesday": "Wednesday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "morningTime": "Morning (9am-1pm)",
+    "afternoonTime": "Afternoon (2pm-6pm)",
+    "eveningTime": "Evening (6pm-9pm)",
+    "summary": "Subscription Summary",
+    "plan": "Plan",
+    "frequency": "Frequency",
+    "delivery": "Delivery",
+    "totalPerDelivery": "Total per delivery",
+    "additionalSavings": "Additional savings of {percent}% for choosing {frequency} frequency",
+    "startSubscription": "Start Subscription",
+    "termsAccept": "By subscribing, you accept our",
+    "termsOfService": "Terms of Service",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy",
+    "faq": "Frequently Asked Questions",
+    "faqSubtitle": "Everything you need to know about our subscriptions",
+    "faqCancel": "Can I cancel anytime?",
+    "faqCancelAnswer": "Yes! There's no commitment. You can cancel, pause, or modify your subscription anytime through your account.",
+    "faqDelivery": "How does delivery work?",
+    "faqDeliveryAnswer": "We deliver directly to your address on your chosen day and time. You'll receive a notification when your delivery is on the way.",
+    "faqChangePlan": "Can I change my plan?",
+    "faqChangePlanAnswer": "Yes, you can upgrade or downgrade your plan anytime. The change will apply to your next delivery.",
+    "faqNotHome": "What if I'm not home?",
+    "faqNotHomeAnswer": "You can leave special delivery instructions or reschedule for another day through the app or website.",
+    "faqFresh": "Are the strawberries always fresh?",
+    "faqFreshAnswer": "Absolutely! Our strawberries are harvested on the delivery day or the day before, ensuring maximum freshness.",
+    "ctaTitle": "Start Today and Get 10% Extra",
+    "ctaSubtitle": "On your first subscription, we offer an additional 10% discount. Use code FIRST10 at checkout.",
+    "startNow": "Start Now",
+    "talkToUs": "Talk to Us"
+  },
+  "b2bDashboard": {
+    "title": "Dashboard",
+    "settings": "Settings",
+    "newOrder": "New Order",
+    "nif": "Tax ID",
+    "discount": "Discount",
+    "totalPurchased": "Total Purchased",
+    "ordersThisMonth": "Orders This Month",
+    "kgPurchased": "Kg Purchased",
+    "totalSavings": "Total Savings",
+    "recentOrders": "Recent Orders",
+    "viewAll": "View all",
+    "order": "Order",
+    "products": "Products",
+    "total": "Total",
+    "status": "Status",
+    "delivered": "Delivered",
+    "processing": "Processing",
+    "scheduled": "Scheduled",
+    "scheduledDeliveries": "Scheduled Deliveries",
+    "manageDeliveries": "Manage deliveries",
+    "scheduleNew": "Schedule New Delivery",
+    "accountManager": "Your Account Manager",
+    "contactManager": "Contact Manager",
+    "creditLine": "Credit Line",
+    "used": "Used",
+    "paymentTerms": "Payment terms",
+    "pendingInvoices": "Pending Invoices",
+    "dueDate": "Due",
+    "noPendingInvoices": "No pending invoices",
+    "viewAllInvoices": "View all invoices",
+    "quickActions": "Quick Actions",
+    "repeatLastOrder": "Repeat Last Order",
+    "exportHistory": "Export History",
+    "requestQuote": "Request Quote"
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Terms and Conditions",
+      "breadcrumb": "Terms and Conditions",
+      "title": "Terms and Conditions of Use",
+      "lastUpdated": "Last updated",
+      "index": "Table of Contents",
+      "sections": {
+        "intro": {
+          "title": "1. Introduction",
+          "content": "Welcome to Gota Vermelha. These terms and conditions govern the use of our website and the purchase of products. By accessing or using our services, you agree to be bound by these terms."
+        },
+        "definitions": {
+          "title": "2. Definitions",
+          "content": "\"Site\" refers to gotavermelha.com. \"User\" refers to anyone who accesses the site. \"Products\" refers to the strawberries and related products we sell. \"We\" refers to Gota Vermelha."
+        },
+        "account": {
+          "title": "3. User Account",
+          "content": "To make purchases, you must create an account by providing accurate and up-to-date information. You are responsible for maintaining the confidentiality of your account and password."
+        },
+        "orders": {
+          "title": "4. Orders and Payments",
+          "content": "All orders are subject to availability. Prices may change without notice. We accept various secure payment methods. Order confirmation will be sent by email."
+        },
+        "delivery": {
+          "title": "5. Deliveries",
+          "content": "We deliver to specified zones. Delivery times are estimated. We are not responsible for delays caused by circumstances beyond our control."
+        },
+        "returns": {
+          "title": "6. Returns",
+          "content": "Due to the perishable nature of our products, returns are only accepted if the product arrives damaged or does not meet quality standards. Contact us within 24 hours."
+        },
+        "subscriptions": {
+          "title": "7. Subscriptions",
+          "content": "Subscriptions renew automatically. You can cancel at any time before the next billing cycle. Refunds are not issued for partial periods."
+        },
+        "intellectual": {
+          "title": "8. Intellectual Property",
+          "content": "All site content, including images, text, and logos, is protected by copyright. Reproduction without written authorization is not permitted."
+        },
+        "liability": {
+          "title": "9. Limitation of Liability",
+          "content": "We shall not be liable for indirect, incidental, or consequential damages. Our maximum liability is limited to the purchase value."
+        },
+        "modifications": {
+          "title": "10. Modifications",
+          "content": "We reserve the right to modify these terms at any time. Changes will take effect immediately upon publication."
+        },
+        "law": {
+          "title": "11. Applicable Law",
+          "content": "These terms are governed by the laws of Spain. Any dispute will be resolved in the courts of A Coruña."
+        },
+        "contact": {
+          "title": "12. Contact",
+          "content": "For any inquiries about these terms, contact us at legal@gotavermelha.com or through our contact form."
+        }
+      },
+      "relatedLinks": "Related Links",
+      "privacyLink": "Privacy Policy",
+      "cookiesLink": "Cookie Policy",
+      "returnsLink": "Return Policy"
+    },
+    "privacy": {
+      "pageTitle": "Privacy Policy",
+      "breadcrumb": "Privacy Policy",
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated",
+      "index": "Table of Contents",
+      "sections": {
+        "controller": {
+          "title": "1. Data Controller",
+          "content": "Gota Vermelha, located in A Coruña, Galicia, Spain, is the data controller for your personal data. You can contact us at privacy@gotavermelha.com."
+        },
+        "dataCollected": {
+          "title": "2. Data Collected",
+          "content": "We collect identification data (name, email, phone), delivery data (address), payment data (securely processed by third parties), and browsing data (cookies, IP)."
+        },
+        "purposes": {
+          "title": "3. Purposes",
+          "content": "We use your data to: process orders, manage deliveries, send commercial communications (with your consent), improve our services, and comply with legal obligations."
+        },
+        "legalBasis": {
+          "title": "4. Legal Basis",
+          "content": "Processing is based on: contract execution (orders), consent (marketing), legitimate interest (service improvement), and legal obligation (invoicing)."
+        },
+        "retention": {
+          "title": "5. Retention",
+          "content": "We retain your data during the commercial relationship and subsequently according to legal deadlines (invoices: 6 years, browsing data: 2 years)."
+        },
+        "sharing": {
+          "title": "6. Data Sharing",
+          "content": "We share data with: transport companies, payment processors, IT service providers. We do not sell your data to third parties."
+        },
+        "rights": {
+          "title": "7. Your Rights",
+          "content": "You have the right to access, rectify, delete, port, and object to the processing of your data. You can exercise these rights at privacy@gotavermelha.com."
+        },
+        "security": {
+          "title": "8. Security",
+          "content": "We implement technical and organizational measures to protect your data: SSL encryption, restricted access, periodic backups."
+        },
+        "cookies": {
+          "title": "9. Cookies",
+          "content": "We use cookies to improve your experience. See our Cookie Policy for more information about the types and how to manage them."
+        },
+        "changes": {
+          "title": "10. Changes",
+          "content": "We may update this policy. We will notify you of significant changes by email or through a notice on the site."
+        }
+      },
+      "relatedLinks": "Related Links",
+      "termsLink": "Terms and Conditions",
+      "cookiesLink": "Cookie Policy",
+      "contactLink": "Contact"
+    },
+    "faq": {
+      "pageTitle": "Frequently Asked Questions",
+      "breadcrumb": "FAQ",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Find answers to the most common questions",
+      "searchPlaceholder": "Search questions...",
+      "categories": {
+        "orders": "Orders",
+        "delivery": "Delivery",
+        "products": "Products",
+        "subscriptions": "Subscriptions",
+        "account": "Account",
+        "payment": "Payments"
+      },
+      "questions": {
+        "orders": {
+          "q1": "How do I place an order?",
+          "a1": "You can place an order directly on our website. Simply add products to your cart, enter your delivery address, and complete the secure payment.",
+          "q2": "Can I modify my order?",
+          "a2": "You can modify your order within 2 hours of confirmation. After that, contact our customer service.",
+          "q3": "How do I cancel an order?",
+          "a3": "To cancel an order, access your account, go to 'My Orders' and select 'Cancel'. If it's already being prepared, contact us."
+        },
+        "delivery": {
+          "q1": "What are the delivery zones?",
+          "a1": "We currently deliver to A Coruña city and surroundings. Check our delivery zones page to see if we reach your address.",
+          "q2": "How long does delivery take?",
+          "a2": "Deliveries are made within 24-48 hours. Orders placed before 2:00 PM are delivered the next day.",
+          "q3": "How much does shipping cost?",
+          "a3": "Shipping is free for orders over €25. For smaller orders, the cost is €3.50."
+        },
+        "products": {
+          "q1": "How are the strawberries grown?",
+          "a1": "Our strawberries are grown using semi-hydroponics, a sustainable method that reduces water and pesticide use, ensuring tastier and more eco-friendly strawberries.",
+          "q2": "How long do fresh strawberries last?",
+          "a2": "We recommend consuming fresh strawberries within 3-5 days. Store them in the refrigerator without washing until ready to eat.",
+          "q3": "Do you offer organic products?",
+          "a3": "Yes, all our strawberries are grown sustainably with environmentally friendly practices."
+        },
+        "subscriptions": {
+          "q1": "How do subscriptions work?",
+          "a1": "Choose the frequency (weekly, bi-weekly, or monthly) and pack size. You'll automatically receive fresh strawberries with a 15% discount.",
+          "q2": "Can I pause my subscription?",
+          "a2": "Yes, you can pause your subscription at any time from your account. You can also skip specific deliveries.",
+          "q3": "Is there a commitment period?",
+          "a3": "No, you can cancel your subscription whenever you want without penalty."
+        },
+        "account": {
+          "q1": "How do I create an account?",
+          "a1": "Click 'Register' in the upper right corner. You can register with your email or use Google/Apple for faster registration.",
+          "q2": "How do I recover my password?",
+          "a2": "On the login page, click 'Forgot your password?' and enter your email to receive a recovery link.",
+          "q3": "How do I delete my account?",
+          "a3": "You can request account deletion by contacting privacy@gotavermelha.com. We will process your request within 48 hours."
+        },
+        "payment": {
+          "q1": "What payment methods do you accept?",
+          "a1": "We accept credit/debit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, Google Pay, and bank transfer.",
+          "q2": "Is it safe to pay on the website?",
+          "a2": "Yes, we use SSL encryption and process payments through Stripe, one of the most secure processors in the world.",
+          "q3": "Can I pay cash on delivery?",
+          "a3": "We currently do not offer cash on delivery. All payments must be made online before delivery."
+        }
+      },
+      "stillHaveQuestions": "Still have questions?",
+      "contactUs": "Contact Us",
+      "contactDescription": "Our team is available Monday to Friday from 9:00 AM to 6:00 PM"
+    },
+    "returns": {
+      "pageTitle": "Return Policy",
+      "breadcrumb": "Returns",
+      "title": "Return Policy",
+      "subtitle": "Your satisfaction is our priority",
+      "guarantee": {
+        "title": "Freshness Guarantee",
+        "description": "If you're not 100% satisfied with the quality of our strawberries, we'll make it right."
+      },
+      "sections": {
+        "freshProducts": {
+          "title": "Fresh Products",
+          "content": "Due to the perishable nature of our fresh strawberries, we do not accept standard returns. However, if the product arrives damaged, spoiled, or does not meet our quality standards, we offer:",
+          "options": {
+            "refund": "Full refund",
+            "replacement": "Free replacement shipment",
+            "credit": "Credit to your account for future purchases"
+          }
+        },
+        "howTo": {
+          "title": "How to Request a Return",
+          "steps": {
+            "step1": {
+              "title": "Contact within 24h",
+              "description": "Send us an email or call us within 24 hours of receiving your order."
+            },
+            "step2": {
+              "title": "Send Photos",
+              "description": "Attach photos of the product and packaging so we can assess the issue."
+            },
+            "step3": {
+              "title": "Wait for Confirmation",
+              "description": "We'll respond within 24 hours with the most appropriate solution."
+            },
+            "step4": {
+              "title": "Receive Your Solution",
+              "description": "We'll process the refund or send the replacement as soon as possible."
+            }
+          }
+        },
+        "otherProducts": {
+          "title": "Other Products",
+          "content": "For non-perishable products (jams, preserves), you have 14 days from receipt to request a return. The product must be unopened and in its original packaging."
+        },
+        "subscriptions": {
+          "title": "Subscriptions",
+          "content": "You can cancel your subscription at any time. Refunds are not issued for deliveries already made. If you cancel before the next cycle, you won't be charged."
+        },
+        "exclusions": {
+          "title": "Exclusions",
+          "content": "Returns are not accepted for: partially consumed products, damage caused by improper storage, or personal taste preferences."
+        }
+      },
+      "contact": {
+        "title": "Need Help?",
+        "description": "We're here to help you",
+        "email": "returns@gotavermelha.com",
+        "phone": "+34 981 XXX XXX",
+        "hours": "Monday to Friday: 9:00 AM - 6:00 PM"
+      }
+    }
+  }
+}
